@@ -40,6 +40,12 @@ Version control will be handled by GitHub.
 
 ## Coding Convention
 
+General coding conventions we will be using:
+* Tabs and not spaces.
+* Function followed by no space.
+* Arguments definition with no space.
+* Constant name is all caps with underscore(_).
+
 ## Initial Architecture
 
 ## Testing Strategy
