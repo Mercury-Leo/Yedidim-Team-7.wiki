@@ -1,4 +1,4 @@
-## A-Maze app Planning
+## Project Inception / Planning Page
 
 A Maze is a navigational app that is in collaboration with Yedidim organisation.
 
