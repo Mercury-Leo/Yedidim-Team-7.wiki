@@ -9,7 +9,7 @@ In the process of the project we will be working in Agile and Scrum.
 1. Will hold up to 50 users.
 2. Will hold up to 5 admins.
 3. Sign up with a team.
-4. Start navigation and get mission per team
+4. Start navigation and get mission per team.
 
 ## Initial planning
 
@@ -24,8 +24,14 @@ In the process of the project we will be working in Agile and Scrum.
 | 1 | Team doesnt understand reqs           | Mid          |  Talk with Team      |
 | 2 | Server cant handle traffic            | High         |  Get more server space |
 | 3 | Interface isnt user friendly          | Low          |  Rework interface     |
+| 4 | GPS server isnt working               | Very High    | Check with google     |
+| 5 | 
 
-## Development
+## Time Table
+
+| # | Task                            | Duration   |     
+|---|---------------------------------|------------|
+| 1 | Team doesnt understand reqs           | Mid          |
 
 ### Tools
 
