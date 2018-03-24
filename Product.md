@@ -1,8 +1,6 @@
+Our app is devided into 2 possibility :
 
-our project contains two parts :
+[outdoors navigation](https://www.docdroid.net/lIBUsJd/document.docx/) is for the maze  in the field 
+ or 
+[urban navigation](https://www.docdroid.net/ZNNK1v0/document.docx) is for the  maze in the street
 
-here documentation
-
-[outdoors navigation](https://www.docdroid.net/lIBUsJd/document.docx/)
-
-[urban navigation](https://www.docdroid.net/ZNNK1v0/document.docx)
