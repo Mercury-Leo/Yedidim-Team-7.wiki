@@ -40,6 +40,12 @@ In the process of the project we will be working in Agile and Scrum.
 | 7 | Create the game area in the map             | 4      |
 | 8 | User interface                              | 6      |
 | 9 | Get missions from vendor and integrate into app | 3     |
+| 10 | Make scoring system and connect between teams   | 4     |
+| 11 | Administrator permissions                  | 2      |
+| 12 | Testing systems                            | 10     |
+| 13 | Alpha testing                              | 7      |
+
+
 
 
 
