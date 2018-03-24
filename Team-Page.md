@@ -2,11 +2,11 @@ We will develop a A valuable educational application for managing navigation act
 for "Yedidim association" as a part of a preparatory program for the army, keep them in school , and raising the percentage of enlistment and contribution to the community among youth at risk.
 
 ## Team members
-[![](https://avatars3.githubusercontent.com/u/37297030?s=400&v=4)(https://github.com/oribn)   [![]
-[![](https://avatars0.githubusercontent.com/u/19935785?s=400&v=4)(https://github.com/mercury-leo)   [![]
-[![](https://avatars0.githubusercontent.com/u/37266191?s=400&v=4)(https://github.com/oshersi)   [![]
-[![](https://avatars2.githubusercontent.com/u/35401613?s=400&v=4)(https://github.com/omerm80github)   [![]
-[![](https://avatars0.githubusercontent.com/u/37264676?s=400&v=4)(https://github.com/schlomo55)   [![]
+[![](https://avatars3.githubusercontent.com/u/37297030?s=400&v=4)(https://github.com/oribn)
+[![](https://avatars0.githubusercontent.com/u/19935785?s=400&v=4)(https://github.com/mercury-leo)
+[![](https://avatars0.githubusercontent.com/u/37266191?s=400&v=4)(https://github.com/oshersi)
+[![](https://avatars2.githubusercontent.com/u/35401613?s=400&v=4)(https://github.com/omerm80github)
+[![](https://avatars0.githubusercontent.com/u/37264676?s=400&v=4)(https://github.com/schlomo55)
 
 
 ## Dirversity
