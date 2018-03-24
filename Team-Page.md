@@ -26,7 +26,7 @@ All team members graduated 12 years of studies and have full matriculation certi
 
 We are in the third year in software engineering at the "College of Engineering" in Jerusalem. 
 
-Served in the military Except the youngest member of the team mercury.
+Served in the military Except the youngest member of the team Mercury.
 
 
 ## Client
