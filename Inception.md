@@ -72,6 +72,8 @@ General coding conventions we will be using:
 
 ## Initial Architecture
 
+![](https://i.imgur.com/TNWclGG.png)
+
 ## Testing Strategy
 
 Testing will be done by scripts that run random walks by using fake GPS.
