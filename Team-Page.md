@@ -22,8 +22,6 @@ for "Yedidim association" as a part of a preparatory program for the army, keep 
 
 ## Education
 
-We all have full a matriculation and graduated from high school
-
 All team members graduated 12 years of studies and have full matriculation certificate,  
 
 We are in the third year in software engineering at the "College of Engineering" in Jerusalem. 
