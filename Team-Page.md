@@ -3,7 +3,6 @@ for "Yedidim association" as a part of a preparatory program for the army, keep 
 
 ## Team members
 
-[![](https://avatars3.githubusercontent.com/u/37343936?s=150&v=4)](https://github.com/schlomo55)   [![](https://avatars1.githubusercontent.com/u/37287921?s=150&v=4)](https://github.com/oribn)   [![](https://avatars1.githubusercontent.com/u/37401545?s=150&v=4)](https://github.com/mercury-leo)   [![](https://avatars1.githubusercontent.com/u/37264555?s=150&v=4)](https://github.com/omerm80github)   [![](https://avatars0.githubusercontent.com/u/37272107?s=150&v=4)](https://github.com/oshersi) 
 
 
 ## Dirversity
