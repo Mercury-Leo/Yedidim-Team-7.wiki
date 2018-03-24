@@ -11,6 +11,12 @@ In the process of the project we will be working in Agile and Scrum.
 3. Sign up with a team.
 4. Start navigation and get mission per team
 
+## Initial planning
+
+*Meeting with client and understanding the reqs.
+*Team members working out the proper way to handle the project.
+*Assign roles to each team member.
+
 ### Risk Management
 
 | # | Risk                            | Severity   |      Response                |
