@@ -17,4 +17,4 @@ In the process of the project we will be working in Agile and Scrum.
 
 | # | Risk                            | Severity   |      Response                |
 |---|---------------------------------|------------|---------------|
-| 0 | New Team           | lOW           |  none       |
+| 0 | Team doesnt understand reqs           | Mid          |  Talk with Team      |
