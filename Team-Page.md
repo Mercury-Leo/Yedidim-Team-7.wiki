@@ -3,16 +3,16 @@ for "Yedidim association" as a part of a preparatory program for the army, keep 
 
 ## Team members
 
-[![](https://avatars0.githubusercontent.com/u/19935785?s=400&v=4)](https://github.com/mercury-leo)
-[![](https://avatars3.githubusercontent.com/u/37297030?s=400&v=4)](https://github.com/oribn)[![](https://avatars0.githubusercontent.com/u/37266191?s=400&v=4)](https://github.com/oshersi)[![](https://avatars2.githubusercontent.com/u/35401613?s=400&v=4)](https://github.com/omerm80)[![](https://avatars0.githubusercontent.com/u/37264676?s=400&v=4)](https://github.com/schlomo55)
+[![](https://avatars0.githubusercontent.com/u/37264676?s=400&v=4)](https://github.com/schlomo55)
+[![](https://avatars3.githubusercontent.com/u/37297030?s=400&v=4)](https://github.com/oribn)[![](https://avatars0.githubusercontent.com/u/37266191?s=400&v=4)](https://github.com/oshersi)[![](https://avatars2.githubusercontent.com/u/35401613?s=400&v=4)](https://github.com/omerm80)[![](https://avatars0.githubusercontent.com/u/19935785?s=400&v=4)](https://github.com/mercury-leo)
 
 ## Dirversity
  
 <ins>Schlomo Cohen</ins> Male, lives in Jerusalem, 26 years old   
-<ins>Ori Ben Shitrit</ins> Male, lives in Jerusalem, 26 years old  
-<ins>Mercury Finnegan</ins> Male, lives in Jerusalem, 22 years old   
-<ins>Omer Moshe</ins> Male, lives in Jerusalem, 27 years old   
+<ins>Ori Ben Shitrit</ins> Male, lives in Jerusalem, 26 years old
 <ins>Osher Siman-Tov</ins> Male, lives in Jerusalem, 26 years old  
+<ins>Omer Moshe</ins> Male, lives in Jerusalem, 27 years old
+<ins>Mercury Finnegan</ins> Male, lives in Jerusalem, 22 years old  
 
 ## Education
 
