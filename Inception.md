@@ -27,5 +27,5 @@ In the process of the project we will be working in Agile and Scrum.
 
 * Firebase
 * Angular
-
+* GPS - Google maps
 
