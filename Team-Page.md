@@ -1,4 +1,4 @@
-We will develop a A valuable educational application for managing navigation activities (urban and / or intercity)
+We will develop a valuable educational application for managing navigation activities (urban  / in field)
 for "Yedidim association" as a part of a preparatory program for the army, keep them in school , and raising the percentage of enlistment and contribution to the community among youth at risk.
 
 ## Team members
