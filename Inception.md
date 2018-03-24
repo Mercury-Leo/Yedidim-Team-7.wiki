@@ -29,9 +29,9 @@ In the process of the project we will be working in Agile and Scrum.
 
 ## Time Table
 
-| # | Task                            | Duration   |     
+| # | Task                            | Duration (Days)   |     
 |---|---------------------------------|------------|
-| 1 | Team doesnt understand reqs           | Mid          |
+| 1 | Learning to work with Google maps           | 2      |
 
 ### Tools
 
