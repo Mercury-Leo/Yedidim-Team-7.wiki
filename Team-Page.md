@@ -26,9 +26,13 @@ Served in the military Except the youngest member of the team mercury.
 
 
 ## Client
+
 Name: "Yedidim Association" 
+
 Contact name: Tomer
+
 Type: Nonprofit Association 
+
 Phone: 054-6886820
 
 ## The spirit of the team
