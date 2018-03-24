@@ -10,4 +10,4 @@ In the process of the project we will be working in Agile and Scrum.
 2. Will have up to 5 admins.
 3. Sign up with a team.
 4. 
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+![text](https://bit.ly/2I2Ee94)
