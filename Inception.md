@@ -44,5 +44,6 @@ Version control will be handled by GitHub.
 
 ## Testing Strategy
 
-
+Testing will be done by scripts that run random walks by using fake GPS.
+At more advance stages, alpha builds will be handed out to a closed group of people to get initial feedback.
 
