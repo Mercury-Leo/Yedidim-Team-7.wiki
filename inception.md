@@ -15,8 +15,8 @@ In the process of the project we will be working in Agile and Scrum.
 
 ### Risk Management
 
-| # | Team (Name&Repo.)               | Deployment |
-|---|---------------------------------|------------|
-| 0 | [Example][example-repo]           | [Deploy of Example][example-deploy]              |
+| # | Risks               | Severity | | Response |
+|---|---------------------------------|------------|--------|
+| 0 | New Team  |Low| None |
 
 
