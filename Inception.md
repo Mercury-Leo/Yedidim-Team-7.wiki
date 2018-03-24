@@ -28,4 +28,21 @@ In the process of the project we will be working in Agile and Scrum.
 * Firebase
 * Angular
 * GPS - Google maps
+* Visual Code
+
+## Deployment
+
+The app will be hosted on Firebase and deployed on an android app.
+
+## Version control
+
+Version control will be handled by GitHub.
+
+## Coding Convention
+
+## Initial Architecture
+
+## Testing Strategy
+
+
 
