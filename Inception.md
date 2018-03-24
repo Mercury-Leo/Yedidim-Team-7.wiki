@@ -11,8 +11,6 @@ In the process of the project we will be working in Agile and Scrum.
 3. Sign up with a team.
 4. Start navigation and get mission per team
 
-### Initial Planning
-
 ### Risk Management
 
 | # | Risk                            | Severity   |      Response                |
