@@ -35,6 +35,12 @@ In the process of the project we will be working in Agile and Scrum.
 | 2 | Learning to work with Angular               | 4      |
 | 3 | Learning to work with Firebase              | 2      |
 | 4 | Setting up database                         | 1      |
+| 5 | Create log-in service(Admin\User)                       | 1      |
+| 6 | Connect Googles Maps API into App           | 2      |
+| 7 | Create the game area in the map             | 4      |
+| 8 | User interface                              | 6      |
+| 9 | Get missions from vendor and integrate into app | 3     |
+
 
 
 ### Tools
