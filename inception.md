@@ -17,7 +17,7 @@ In the process of the project we will be working in Agile and Scrum.
 
 |#|Risk|Severity|Response|
 |-|---||--------|--------|
-|1|RiskA||Low|None|
+|1|RiskA|Low|None|
 
 
 
