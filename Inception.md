@@ -1,4 +1,4 @@
-## Project Inception / Planning Page
+# Project Inception / Planning Page
 
 ### Process  
 
