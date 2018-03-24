@@ -44,10 +44,8 @@ In the process of the project we will be working in Agile and Scrum.
 | 11 | Administrator permissions                  | 2      |
 | 12 | Testing systems                            | 10     |
 | 13 | Alpha testing                              | 7      |
-
-
-
-
+| 14 | Final bug fixes                            | 15     |
+| 15 | Product launch                             | 1      |
 
 ### Tools
 
