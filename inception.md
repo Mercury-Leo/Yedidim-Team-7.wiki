@@ -13,5 +13,11 @@ In the process of the project we will be working in Agile and Scrum.
 
 ### Initial Planning
 
+### Risk Management
+
+|#|Risk|Severity|Response|
+|-|---||--------|--------|
+|1|RiskA||Low|None|
+
 
 
