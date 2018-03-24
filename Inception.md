@@ -32,6 +32,10 @@ In the process of the project we will be working in Agile and Scrum.
 | # | Task                            | Duration (Days)   |     
 |---|---------------------------------|------------|
 | 1 | Learning to work with Google maps           | 2      |
+| 2 | Learning to work with Angular               | 4      |
+| 3 | Learning to work with Firebase              | 2      |
+| 4 | Setting up database                         | 1      |
+
 
 ### Tools
 
