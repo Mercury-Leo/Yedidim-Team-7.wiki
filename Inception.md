@@ -21,7 +21,7 @@ In the process of the project we will be working in Agile and Scrum.
 
 | # | Risk                            | Severity   |      Response                |
 |---|---------------------------------|------------|---------------|
-| 1 | Team doesnt understand reqs           | Mid          |  Talk with Team      |
+| 1 | Team doesnt understand reqs           | Mid          |  Talk with Team until all understand      |
 | 2 | Server cant handle traffic            | High         |  Get more server space |
 | 3 | Interface isnt user friendly          | Low          |  Rework interface     |
 | 4 | GPS server isnt working               | Very High    | Check with google     |
