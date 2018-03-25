@@ -53,7 +53,6 @@ In the process of the project we will be working in Agile and Scrum.
 ### Tools
 
 * Firebase
-* Angular
 * GPS - Google maps
 * Visual Code
 
