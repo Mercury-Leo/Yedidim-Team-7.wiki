@@ -9,7 +9,10 @@ In the process of the project we will be working in Agile and Scrum.
 1. Will hold up to 50 users.
 2. Will hold up to 5 admins.
 3. Sign up with a team.
-4. Start navigation and get mission per team.
+4. Start navigation.
+5. Each team gets a mission.
+6. Compare team scores.
+7. Show other teams the allover scores.
 
 ## Initial planning
 
