@@ -1,3 +1,3 @@
-## SRS - Software Requirements Specification
+## Software Requirements Specification
 
 ### [SRS Document](https://www.docdroid.net/lIBUsJd/document.docx/) 
