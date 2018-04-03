@@ -16,44 +16,44 @@
 ### 1. SRS - Software Requirements Specification
 
 
--- 1.1 [Prototype & Risk Status](https://www.docdroid.net/lIBUsJd/document.docx/) 
+-- 1.1 [Prototype & Risk Status](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#srs---software-requirements-specification) 
 
--- 1.2 [SRS-Review-Summary](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS-:-review-summary) 
+-- 1.2 [SRS-Review-Summary](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#srs---software-requirements-specification) 
 
 ### 2. Optional: SRS External Document:
 
--- 2.1 [link](https://www.docdroid.net/lIBUsJd/document.docx/)
+-- 2.1 [link](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#optional-srs-external-document)
 
 ### 3. Introduction
 
--- 3.1 [Goal](https://www.docdroid.net/lIBUsJd/document.docx/)
+-- 3.1 [Goal](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#introduction)
 
--- 3.2 [Scope](https://www.docdroid.net/lIBUsJd/document.docx/)
+-- 3.2 [Scope](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#introduction)
 
--- 3.3 [Glossary](https://www.docdroid.net/lIBUsJd/document.docx/)
+-- 3.3 [Glossary](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#introduction)
 
--- 3.4 [Overview](https://www.docdroid.net/lIBUsJd/document.docx/)
+-- 3.4 [Overview](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#introduction)
 
 ### 4. Use cases
 
--- 4.1 [Actor & Stakeholer Table](https://www.docdroid.net/lIBUsJd/document.docx/)
+-- 4.1 [Actor & Stakeholer Table](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#use-cases)
 
--- 4.2 [Main Use-case Diagram](https://www.docdroid.net/lIBUsJd/document.docx/)
+-- 4.2 [Main Use-case Diagram](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#use-cases)
 
--- 4.3 [UC1](https://www.docdroid.net/lIBUsJd/document.docx/)
+-- 4.3 [UC1](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#use-cases)
 
--- 4.4 [UC2](https://www.docdroid.net/lIBUsJd/document.docx/)
+-- 4.4 [UC2](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#use-cases)
 
 ### 5. User Stories
 
 ### 6. Other / Non-functional Requirements
 
 
--- 6.1 [Environmental Requirements](https://www.docdroid.net/lIBUsJd/document.docx/)
+-- 6.1 [Environmental Requirements](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#other--non-functional-requirements)
 
--- 6.2 [Hardware Requirements](https://www.docdroid.net/lIBUsJd/document.docx/)
+-- 6.2 [Hardware Requirements](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#other--non-functional-requirements)
 
--- 6.3 [Additional Requirements](https://www.docdroid.net/lIBUsJd/document.docx/)
+-- 6.3 [Additional Requirements](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#other--non-functional-requirements)
 
 ### 7. User Interface Prototype
 
