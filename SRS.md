@@ -6,7 +6,7 @@
 
 | Name project | the race of yedidim                                                     |
 | team project | schlomo cohen , omer moshe , osher siman-tov , ori ben-shitrit, mercury |
-| Attached files |                                                                         |
+| Attached fil |                                                                         |
 
 
 ## Table of Contents :
