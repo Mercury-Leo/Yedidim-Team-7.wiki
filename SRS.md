@@ -1,5 +1,6 @@
-
-
+|Name's project| the race of yedidim|
+|team's project|schlomo cohen , omer moshe , osher siman-tov , ori ben-shitrit, mercury |
+|Attached files||
 ## Table of Contents :
 
 ### 1. SRS - Software Requirements Specification
