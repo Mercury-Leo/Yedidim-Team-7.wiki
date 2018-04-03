@@ -2,33 +2,54 @@
 
 ## Table of Contents
 
-[Prototype & Risk Status](https://www.docdroid.net/lIBUsJd/document.docx/) 
+### 1. SRS - Software Requirements Specification
 
-[SRS-Review-Summary](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS-:-review-summary) 
 
-[link](https://www.docdroid.net/lIBUsJd/document.docx/)
+-- 1.1 [Prototype & Risk Status](https://www.docdroid.net/lIBUsJd/document.docx/) 
 
-[Goal](https://www.docdroid.net/lIBUsJd/document.docx/)
+-- 1.2 [SRS-Review-Summary](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS-:-review-summary) 
 
-[Scope](https://www.docdroid.net/lIBUsJd/document.docx/)
+### 2. Optional: SRS External Document:
 
-[Glossary](https://www.docdroid.net/lIBUsJd/document.docx/)
+-- 2.1 [link](https://www.docdroid.net/lIBUsJd/document.docx/)
 
-[Overview](https://www.docdroid.net/lIBUsJd/document.docx/)
+### 3. Introduction
 
-[Actor & Stakeholer Table](https://www.docdroid.net/lIBUsJd/document.docx/)
+-- 3.1 [Goal](https://www.docdroid.net/lIBUsJd/document.docx/)
 
-[Main Use-case Diagram](https://www.docdroid.net/lIBUsJd/document.docx/)
+-- 3.2 [Scope](https://www.docdroid.net/lIBUsJd/document.docx/)
 
-[UC1](https://www.docdroid.net/lIBUsJd/document.docx/)
+-- 3.3 [Glossary](https://www.docdroid.net/lIBUsJd/document.docx/)
 
-[UC2](https://www.docdroid.net/lIBUsJd/document.docx/)
+-- 3.4 [Overview](https://www.docdroid.net/lIBUsJd/document.docx/)
 
-[Environmental Requirements](https://www.docdroid.net/lIBUsJd/document.docx/)
+### 4. Use cases
 
-[Hardware Requirements](https://www.docdroid.net/lIBUsJd/document.docx/)
+-- 4.1 [Actor & Stakeholer Table](https://www.docdroid.net/lIBUsJd/document.docx/)
 
-[Additional Requirements](https://www.docdroid.net/lIBUsJd/document.docx/)
+-- 4.2 [Main Use-case Diagram](https://www.docdroid.net/lIBUsJd/document.docx/)
+
+-- 4.3 [UC1](https://www.docdroid.net/lIBUsJd/document.docx/)
+
+-- 4.4 [UC2](https://www.docdroid.net/lIBUsJd/document.docx/)
+
+### 5. User Stories
+
+### 6. Other / Non-functional Requirements
+
+
+-- 6.1 [Environmental Requirements](https://www.docdroid.net/lIBUsJd/document.docx/)
+
+-- 6.2 [Hardware Requirements](https://www.docdroid.net/lIBUsJd/document.docx/)
+
+-- 6.3 [Additional Requirements](https://www.docdroid.net/lIBUsJd/document.docx/)
+
+### 7. User Interface Prototype
+
+### 8. Requirements Table (optional)
+
+
+
 
 ## SRS - Software Requirements Specification
 
