@@ -2,7 +2,7 @@
 
 [Prototype & Risk Status](https://www.docdroid.net/lIBUsJd/document.docx/) 
 
-[SRS-Review-Summary](https://www.docdroid.net/lIBUsJd/document.docx/) 
+[SRS-Review-Summary](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS-:-review-summary) 
 
 ## Optional: SRS External Document:
 [link](https://www.docdroid.net/lIBUsJd/document.docx/)
