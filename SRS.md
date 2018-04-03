@@ -55,43 +55,43 @@
 
 ## SRS - Software Requirements Specification
 
-Prototype & Risk Status
+### Prototype & Risk Status
 
-SRS-Review-Summary
+### SRS-Review-Summary
 
 ## Optional: SRS External Document:
 
-link
+### link
 
 ## Introduction
 
-Goal
+### Goal
 
-Scope
+### Scope
 
-Glossary
+### Glossary
 
-Overview
+### Overview
 
 ## Use cases
 
-Actor & Stakeholer Table
+### Actor & Stakeholer Table
 
-Main Use-case Diagram
+### Main Use-case Diagram
 
-UC1
+### UC1
 
-UC2
+### UC2
 
 ## User Stories
 
 ## Other / Non-functional Requirements
 
-Environmental Requirements
+### Environmental Requirements
 
-Hardware Requirements
+### Hardware Requirements
 
-Additional Requirements
+### Additional Requirements
 
 ## User Interface Prototype
 
