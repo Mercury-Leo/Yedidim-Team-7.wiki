@@ -68,7 +68,7 @@
 
 ### Prototype & Risk Status
 
-### SRS-Review-Summary
+### [SRS-Review-Summary](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS-:-review-summary)
 
 ## Optional: SRS External Document:
 
