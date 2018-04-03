@@ -7,7 +7,7 @@
 |              |                                                                         |  
 |--------------|-------------------------------------------------------------------------| 
 | Name's project : | the race of yedidim                                                     |
-| team's project : | schlomo cohen , omer moshe , osher siman-tov , ori ben-shitrit, mercury |
+| Team's project : | schlomo cohen , omer moshe , osher siman-tov , ori ben-shitrit, mercury |
 | Attached file : |          vfdvfvfvf                                                      |
 
 
