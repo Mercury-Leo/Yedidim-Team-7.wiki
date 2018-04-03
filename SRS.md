@@ -6,7 +6,7 @@
 
 |              |                                                                         |  
 |--------------|-------------------------------------------------------------------------| 
-| Name's project:    | [the race of yedidim](https://github.com/Mercury-Leo/Yedidim-Team-7/home)                                                     |
+| Name's project:    | [the race of yedidim](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki)                                                     |
 | Team's project:    | [Schlomo Cohen](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#dirversity) , [Omer Moshe](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#dirversity) , [Osher Siman-Tov](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#dirversity) , [Ori Ben-Shitrit](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#dirversity), [Mercury Finnegan](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#dirversity) |
 | Attached file:     |  [more documents](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Product)                                                                        |
 | Attached link:     |         [Yedidim Site](https://www.yedidim-odt.co.il/)                                       |
