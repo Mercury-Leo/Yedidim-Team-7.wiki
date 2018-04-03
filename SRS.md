@@ -1,10 +1,10 @@
-# SRS - Software Requirements Specification
+## SRS - Software Requirements Specification
 
 [Prototype & Risk Status](https://www.docdroid.net/lIBUsJd/document.docx/) 
 
 [SRS-Review-Summary](https://www.docdroid.net/lIBUsJd/document.docx/) 
 
-# Optional: SRS External Document:
+## Optional: SRS External Document:
 [link](https://www.docdroid.net/lIBUsJd/document.docx/)
 
 ### Introduction
