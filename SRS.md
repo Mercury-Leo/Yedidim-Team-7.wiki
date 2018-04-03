@@ -62,7 +62,7 @@ UC2
 
 ## User Stories
 
-## Other / Non-functioanl Requirements
+## Other / Non-functional Requirements
 
 Environmental Requirements
 
