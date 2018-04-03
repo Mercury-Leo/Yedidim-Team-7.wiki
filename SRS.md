@@ -7,8 +7,8 @@
 |              |                                                                         |  
 |--------------|-------------------------------------------------------------------------| 
 | Name's project : | the race of yedidim                                                     |
-| Team's project : | schlomo cohen , omer moshe , osher siman-tov , ori ben-shitrit, mercury |
-| Attached file : |          vfdvfvfvf                                                      |
+| Team's project : | [Schlomo Cohen](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#dirversity) , [Omer Moshe](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#dirversity) , [Osher Siman-Tov](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#dirversity) , [Ori Ben-Shitrit](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#dirversity), [Mercury Finnegan](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#dirversity) |
+| Attached file : |                                                                          |
 
 
 ## Table of Contents :
