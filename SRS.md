@@ -70,7 +70,8 @@
 
 -- [Risk](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Inception#risk-management)
 
-### [SRS-Review-Summary](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS-:-review-summary)
+### SRS-Review-Summary
+[Review Summary](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS-:-review-summary)
 
 ## Optional: SRS External Document:
 
