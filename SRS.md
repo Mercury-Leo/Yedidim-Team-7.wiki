@@ -75,7 +75,7 @@
 
 ## Optional: SRS External Document:
 
-### link
+### [link]()
 
 ## Introduction
 
