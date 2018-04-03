@@ -1,11 +1,10 @@
 
 
-|   Risk  | Severity  | Response  |
-|---------|-----------|-----------|  
 
 
 
-|      #       |                          #                                              |  
+
+|              |                                                                         |  
 |--------------|-------------------------------------------------------------------------| 
 | Name project | the race of yedidim                                                     |
 | team project | schlomo cohen , omer moshe , osher siman-tov , ori ben-shitrit, mercury |
