@@ -1,13 +1,12 @@
-## SRS - Software Requirements Specification
+## SRS
+
+## Table of Contents
 
 [Prototype & Risk Status](https://www.docdroid.net/lIBUsJd/document.docx/) 
 
 [SRS-Review-Summary](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS-:-review-summary) 
 
-## Optional: SRS External Document:
 [link](https://www.docdroid.net/lIBUsJd/document.docx/)
-
-## Introduction
 
 [Goal](https://www.docdroid.net/lIBUsJd/document.docx/)
 
@@ -17,9 +16,6 @@
 
 [Overview](https://www.docdroid.net/lIBUsJd/document.docx/)
 
-## Use cases
-
-
 [Actor & Stakeholer Table](https://www.docdroid.net/lIBUsJd/document.docx/)
 
 [Main Use-case Diagram](https://www.docdroid.net/lIBUsJd/document.docx/)
@@ -28,15 +24,33 @@
 
 [UC2](https://www.docdroid.net/lIBUsJd/document.docx/)
 
-## User Stories
-
-## Other / Non-functioanl Requirements
 [Environmental Requirements](https://www.docdroid.net/lIBUsJd/document.docx/)
 
 [Hardware Requirements](https://www.docdroid.net/lIBUsJd/document.docx/)
 
 [Additional Requirements](https://www.docdroid.net/lIBUsJd/document.docx/)
 
-## User Interface Prototype
+## SRS - Software Requirements Specification
 
+Prototype & Risk Status
+SRS-Review-Summary
+##Optional: SRS External Document:
+link
+
+##Introduction
+Goal
+Scope
+Glossary
+Overview
+## Use cases
+Actor & Stakeholer Table
+Main Use-case Diagram
+UC1
+UC2
+## User Stories
+## Other / Non-functioanl Requirements
+Environmental Requirements
+Hardware Requirements
+Additional Requirements
+## User Interface Prototype
 ## Requirements Table (optional)
