@@ -76,7 +76,7 @@
 
 ## SRS External Document:
 
--- [SRS Document](https://drive.google.com/open?id=1-cuBQ2kqKyOVVWvVFJ5dFBFLnoORXSce)
+-- [SRS Document]()
 
 ## Introduction
 
@@ -103,6 +103,12 @@ The following content will be a more in depth view about the application.
 --
 
 ## Use cases
+
+| Actor |      Objective      |
+|---|-----------------|
+| Students | ... |
+| 2 | ... |
+
 
 ### Actor & Stakeholer Table
 
