@@ -23,7 +23,7 @@
 
 ### 2.SRS External Document:
 
--- 2.1 [link](https://drive.google.com/open?id=1-cuBQ2kqKyOVVWvVFJ5dFBFLnoORXSce)
+-- 2.1 [SRS Document](https://drive.google.com/open?id=1-cuBQ2kqKyOVVWvVFJ5dFBFLnoORXSce){:target="_blank"}
 
 ### 3. Introduction
 
