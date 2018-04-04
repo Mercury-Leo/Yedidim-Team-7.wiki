@@ -83,24 +83,17 @@
 ### Goal
 We are making an Android based application for Yedidim(More information in SRS External document) . The application will be shared between the operator and the users(The team). The operator will decide the teams number, navigational zone and difficulty. Each team will get a zone to navigate with attached missions, each team will have to solve missions in order to progress. Each team will have a team leader who will be handling answering the questions.       
 
---
-
 ### Scope
 The application will run only on Android devices and will need functioning GPS service.
-
--- 
 
 ### Glossary
 Admin - The handler who will manage the navigation yet not bet part of it.
 Team leader - Will be part of the users yet only them can answer questions.
 User - Part of the team and could be a Team leader.
 
--- 
 
 ### Overview
 The following content will be a more in depth view about the application.
-
---
 
 ## Use cases
 
@@ -114,7 +107,6 @@ The following content will be a more in depth view about the application.
 | Admin    | Will decide which map and questions to give out to each team. |
 | GPS Server | Will provide maps and location service. |
 | Mission Server | Will provide maps and information. |
---
 
 ### Main Use-case Diagram
 
@@ -137,8 +129,8 @@ The following content will be a more in depth view about the application.
 -- 
 
 ### Hardware Requirements
-
--- 
+*Android OS
+*GPS service
 
 ### Additional Requirements
 
