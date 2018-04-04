@@ -104,6 +104,9 @@ The following content will be a more in depth view about the application.
 
 ## Use cases
 
+
+### Actor & Stakeholer Table
+
 | Actor |      Objective      |
 |---|-----------------|
 | Users | Will get a map from the server and missions based on locations.  |
@@ -111,12 +114,6 @@ The following content will be a more in depth view about the application.
 | Admin    | Will decide which map and questions to give out to each team. |
 | GPS Server | Will provide maps and location service. |
 | Mission Server | Will provide maps and information. |
-
-*Use cases to be here*
-
-
-### Actor & Stakeholer Table
-
 --
 
 ### Main Use-case Diagram
