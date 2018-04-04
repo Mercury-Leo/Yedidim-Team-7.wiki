@@ -74,9 +74,9 @@
 ### SRS-Review-Summary
 -- [Review Summary](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS-:-review-summary)
 
-## Optional: SRS External Document:
+## SRS External Document:
 
--- [link]()
+-- [SRS Document](https://drive.google.com/open?id=1-cuBQ2kqKyOVVWvVFJ5dFBFLnoORXSce)
 
 ## Introduction
 
