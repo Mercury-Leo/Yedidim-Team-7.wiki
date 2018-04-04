@@ -21,9 +21,9 @@
 
 -- 1.2 [SRS-Review-Summary](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#srs---software-requirements-specification) 
 
-### 2. Optional: SRS External Document:
+### 2.SRS External Document:
 
--- 2.1 [link](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#optional-srs-external-document)
+-- 2.1 [link](https://drive.google.com/open?id=1-cuBQ2kqKyOVVWvVFJ5dFBFLnoORXSce)
 
 ### 3. Introduction
 
