@@ -86,7 +86,7 @@ We are making an Android based application for Yedidim(More information in SRS E
 --
 
 ### Scope
-The application will run only on Android devices.
+The application will run only on Android devices and will need functioning GPS service.
 
 -- 
 
@@ -106,9 +106,11 @@ The following content will be a more in depth view about the application.
 
 | Actor |      Objective      |
 |---|-----------------|
-| Users |  |
-| Team Leader | ... |
-| Admin    |  |
+| Users | Will get a map from the server and missions based on locations.  |
+| Team Leader | Will answer the questions given per mission.|
+| Admin    | Will decide which map and questions to give out to each team. |
+| GPS Server | Will provide maps and location service. |
+| Mission Server | Will provide maps and information. |
 
 
 ### Actor & Stakeholer Table
