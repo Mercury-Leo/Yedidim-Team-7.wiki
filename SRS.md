@@ -112,6 +112,8 @@ The following content will be a more in depth view about the application.
 | GPS Server | Will provide maps and location service. |
 | Mission Server | Will provide maps and information. |
 
+*Use cases to be here*
+
 
 ### Actor & Stakeholer Table
 
