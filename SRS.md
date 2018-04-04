@@ -106,8 +106,9 @@ The following content will be a more in depth view about the application.
 
 | Actor |      Objective      |
 |---|-----------------|
-| Students | ... |
-| 2 | ... |
+| Users |  |
+| Team Leader | ... |
+| Admin    |  |
 
 
 ### Actor & Stakeholer Table
