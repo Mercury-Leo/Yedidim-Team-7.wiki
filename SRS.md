@@ -129,8 +129,8 @@ The following content will be a more in depth view about the application.
 -- 
 
 ### Hardware Requirements
-*Android OS
-*GPS service
+1.Android OS
+2.GPS service
 
 ### Additional Requirements
 
