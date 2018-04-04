@@ -86,14 +86,19 @@ We are making an Android based application for Yedidim(More information in SRS E
 --
 
 ### Scope
+The application will run only on Android devices.
 
 -- 
 
 ### Glossary
+Admin - The handler who will manage the navigation yet not bet part of it.
+Team leader - Will be part of the users yet only them can answer questions.
+User - Part of the team and could be a Team leader.
 
 -- 
 
 ### Overview
+The following content will be a more in depth view about the application.
 
 --
 
