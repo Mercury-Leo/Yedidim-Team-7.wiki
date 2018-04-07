@@ -123,7 +123,7 @@ The following content will be a more in depth view about the application.
 
 ### Main Use-case Diagram
 
-![Use case](https://i.imgur.com/kHeOvoL.png)
+![Use case 2](https://i.imgur.com/2Ijrubu.png)
 
 ### UC1
 |      |                        |
@@ -139,10 +139,6 @@ The following content will be a more in depth view about the application.
 | Successful completion | 8 |
 
 ### UC2
-
--- 
-
-![Use case 2](https://i.imgur.com/2Ijrubu.png)
 
 ## User Stories
 
