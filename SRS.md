@@ -55,8 +55,10 @@
 
 ### 6. User Interface Prototype
 
-### 7. Requirements Table 
+-- 6.1 [UIS](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#user-interface-prototype)
 
+### 7. Requirements Table 
+--7.1 [](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#requirements-table)
 
 
 ***
