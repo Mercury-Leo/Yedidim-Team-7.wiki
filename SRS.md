@@ -137,6 +137,10 @@ The following content will be a more in depth view about the application.
 | ----- | ----------- |
 | Log in | As a user i shall need to sign in to the app to participate in the game. As an Admin i need to sign in to start the game and configure it. |
 | Navigation & Missions | As a user i need to reach the goals and complete the missions on time.|
+| Navigation start | The admin will start the navigation when all the team users have sign in.|
+| Navigation | Every team needs to reach the destination assigned to them. |
+| Mission | Once the team reaches the destination they will have to complete a mission to progress. |
+| End navigation | Once the timer runs out, every team has to reach the final destination. |
 
 ## Other / Non-functional Requirements
 
