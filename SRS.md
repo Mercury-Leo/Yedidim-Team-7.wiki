@@ -175,7 +175,7 @@ The app will be Android based and will run with Android version 5.0 and up.
 
 ### Additional Requirements
 
--- 
+-
 
 ## User Interface Prototype
 
