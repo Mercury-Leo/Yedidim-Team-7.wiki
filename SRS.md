@@ -140,8 +140,9 @@ The following content will be a more in depth view about the application.
 -- 
 
 ### Hardware Requirements
-1.Android OS
-2.GPS service
+*Android OS version 5.0 and up. 
+*GPS service.
+*Internet connection.
 
 ### Additional Requirements
 
