@@ -41,9 +41,9 @@
 
 -- 4.2 [Main Use-case Diagram](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#use-cases)
 
--- 4.3 [UC1](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#UC1)
+-- 4.3 [UC1](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#uc1)
 
--- 4.4 [UC2](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#UC2)
+-- 4.4 [UC2](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#uc2)
 
 ### 5. User Stories
 
@@ -205,4 +205,3 @@ The users get missions based on the location and the team leader can enter the a
 | Requirements | Type  | Use case | Severity  |
 |---|-----------------|-----|---------|
 | Req| Functional\non-functional    |  UC1 |   Low/mid/high/very high |
-
