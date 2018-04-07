@@ -128,15 +128,15 @@ The following content will be a more in depth view about the application.
 ### UC1
 |      |                        |
 | ----- | --------------------- |
-| Name | Log in with group name |
+| Name | My location |
 | Main actor | User |
-| Objective | Log in with group name into the game. |
-| Scope | 3 |
-| Interest holders | 4 |
-| Description | 5 |
-| Trigger | Getting  |
+| Objective | Checks the users current location. |
+| Scope | GPS server, User |
+| Interest holders | User - Get its current location. Admin - Get the users locations if needed. |
+| Description | An option for the user to get the current location when needed. |
+| Trigger | When the user presses the button to receive the location. |
 | Pre-conditions | None. |
-| Successful completion | 8 |
+| Successful completion | When the user requests the location and successfully receives the correct location.  |
 
 ### UC2
 
