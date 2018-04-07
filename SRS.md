@@ -133,6 +133,11 @@ The following content will be a more in depth view about the application.
 
 ## User Stories
 
+| Story | Description |
+| ----- | ----------- |
+| Log in | As a user i shall need to sign in to the app to participate in the game. As an Admin i need to sign in to start the game and configure it. |
+| Navigation & Missions | As a user i need to reach the goals and complete the missions on time.|
+
 ## Other / Non-functional Requirements
 
 ### Environmental Requirements
