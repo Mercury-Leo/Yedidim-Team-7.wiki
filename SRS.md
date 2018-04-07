@@ -153,6 +153,6 @@ The app will be Android based and will run with Android version 5.0 and up.
 ## Requirements Table
 
 | Requirements | Type  | Use case | Severity  |
-|---|-----------------|
+|---|-----------------|-----|---------|
 | Req| Functional\non-functional    |  UC1 |   Low/mid/high/very high |
 
