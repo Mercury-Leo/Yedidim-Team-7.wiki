@@ -205,3 +205,21 @@ The users get missions based on the location and the team leader can enter the a
 | Requirements | Type  | Use case | Severity  |
 |---|-----------------|-----|---------|
 | Req| Functional\non-functional    |  UC1 |   Low/mid/high/very high |
+
+
+
+
+|#|Requirement|Type|Source|Rank|Effort(in days)|
+|----|----|----|----|----|----|
+|1|Enter navigation point |Function|UC2|3|3|
+|2|Get my location|Function|UC2|2|3|
+|3|Navigator tool|Usability|UC2|1|1|
+|4|Navigation to finish/start point|Function|UC2|3|2|
+|5|View group table|Function|UC2|1|1|
+|6|Emergency Button|Function|UC2|2|1|
+|7|Login with group name|Function|UC1|2|3|
+|8|Start navigation|Function|UC1|3|2|
+|9|Operating instructions|Usability|UC1|1|1|
+|10|Contact admin|Function|UC1|1|1|
+|11|End navigation|Function|US4|2|2|
+|12|Mission|Function|US5|2|3|
