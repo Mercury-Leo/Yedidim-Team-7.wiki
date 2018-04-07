@@ -108,6 +108,8 @@ The following content will be a more in depth view about the application.
 
 ## Use cases
 
+![Use case](https://drive.google.com/open?id=1HqI3feHBxyF52HFnMucZkFRP5AOIrCsw)
+
 
 ### Actor & Stakeholer Table
 
