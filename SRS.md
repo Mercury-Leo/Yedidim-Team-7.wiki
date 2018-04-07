@@ -126,7 +126,8 @@ The following content will be a more in depth view about the application.
 ![Use case](https://i.imgur.com/kHeOvoL.png)
 
 ### UC1
-
+|      |                        |
+| ----- | --------------------- |
 | Name | Log in with group name |
 | Main actor | 1  |
 | Objective | 2 |
