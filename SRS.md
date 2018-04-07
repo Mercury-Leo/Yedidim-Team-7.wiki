@@ -202,13 +202,6 @@ The users get missions based on the location and the team leader can enter the a
 
 ## Requirements Table
 
-| Requirements | Type  | Use case | Severity  |
-|---|-----------------|-----|---------|
-| Req| Functional\non-functional    |  UC1 |   Low/mid/high/very high |
-
-
-
-
 |#|Requirement|Type|Source|Rank|Effort(in days)|
 |----|----|----|----|----|----|
 |1|Enter navigation point |Function|UC2|3|3|
