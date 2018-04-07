@@ -6,7 +6,7 @@ Welcome to the Project-Yedidim-Team-7 wiki!
 |1|Enter navigation point |Function|UC2|3|3|
 |2|Get my location|Function|UC2|2|3|
 |3|Navigator tool|Usability|UC2|1|1|
-|4|Navigation to finish/start point|Function|3|2|ASDFSD|
+|4|Navigation to finish/start point|Function|UC2|3|2|
 |5|View group table|Function|UC2|1|1|
 |6|Emergency Button|Function|UC2|2|1|
 |7|Login with group name|Function|UC1|2|3|
