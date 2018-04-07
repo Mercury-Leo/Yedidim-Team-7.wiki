@@ -125,7 +125,7 @@ The following content will be a more in depth view about the application.
 
 ![Use case 2](https://i.imgur.com/2Ijrubu.png)
 
-For more in depth use cases diagram about logging in press <a href="https://i.imgur.com/kHeOvoL.png" target="_blank">here</a>
+For more in depth use cases diagram about logging in press <a href="https://i.imgur.com/kHeOvoL.png" target= "_blank" >here</a>
 
 
 ### UC1
