@@ -120,10 +120,9 @@ The following content will be a more in depth view about the application.
 
 ### Main Use-case Diagram
 
-![Use case 2](https://i.imgur.com/2Ijrubu.png)
+![Use case 1](https://i.imgur.com/2Ijrubu.png)
 
-For more in depth use cases diagram about logging in press <a href="https://i.imgur.com/kHeOvoL.png" target= "_blank" >here</a>.
-
+![Use case 2](https://i.imgur.com/kHeOvoL.png)
 
 ### UC1
 |      |                        |
