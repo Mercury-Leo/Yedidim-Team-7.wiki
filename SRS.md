@@ -43,7 +43,7 @@
 -- 3.4 [UC2](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#uc2)
 
 ### 4. User Stories
-
+-- 4.1 [US](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#user-stories)
 ### 5. Other / Non-functional Requirements
 
 
