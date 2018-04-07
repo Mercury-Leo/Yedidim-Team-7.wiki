@@ -142,6 +142,8 @@ The following content will be a more in depth view about the application.
 
 -- 
 
+![Use case 2](https://i.imgur.com/2Ijrubu.png)
+
 ## User Stories
 
 | Story | Description |
