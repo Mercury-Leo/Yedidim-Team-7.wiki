@@ -108,7 +108,7 @@ The following content will be a more in depth view about the application.
 
 ## Use cases
 
-![Use case](https://imgur.com/PG0T7O2)
+![Use case](https://i.imgur.com/PG0T7O2.png)
 
 
 ### Actor & Stakeholer Table
