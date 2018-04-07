@@ -21,44 +21,41 @@
 
 -- 1.2 [SRS-Review-Summary](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#srs---software-requirements-specification) 
 
-### 2.SRS External Document:
 
--- 2.1 [SRS Document](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#optional-srs-external-document)
+### 2. Introduction
 
-### 3. Introduction
+-- 2.1 [Goal](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#introduction)
 
--- 3.1 [Goal](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#introduction)
+-- 2.2 [Scope](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#introduction)
 
--- 3.2 [Scope](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#introduction)
+-- 2.3 [Glossary](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#introduction)
 
--- 3.3 [Glossary](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#introduction)
+-- 2.4 [Overview](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#introduction)
 
--- 3.4 [Overview](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#introduction)
+### 3. Use cases
 
-### 4. Use cases
+-- 3.1 [Actor & Stakeholer Table](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#use-cases)
 
--- 4.1 [Actor & Stakeholer Table](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#use-cases)
+-- 3.2 [Main Use-case Diagram](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#use-cases)
 
--- 4.2 [Main Use-case Diagram](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#use-cases)
+-- 3.3 [UC1](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#uc1)
 
--- 4.3 [UC1](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#uc1)
+-- 3.4 [UC2](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#uc2)
 
--- 4.4 [UC2](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#uc2)
+### 4. User Stories
 
-### 5. User Stories
-
-### 6. Other / Non-functional Requirements
+### 5. Other / Non-functional Requirements
 
 
--- 6.1 [Environmental Requirements](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#other--non-functional-requirements)
+-- 5.1 [Environmental Requirements](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#other--non-functional-requirements)
 
--- 6.2 [Hardware Requirements](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#hardware-requirements)
+-- 5.2 [Hardware Requirements](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#hardware-requirements)
 
--- 6.3 [Additional Requirements](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#additional-requirements)
+-- 5.3 [Additional Requirements](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#additional-requirements)
 
-### 7. User Interface Prototype
+### 6. User Interface Prototype
 
-### 8. Requirements Table (optional)
+### 7. Requirements Table (optional)
 
 
 
