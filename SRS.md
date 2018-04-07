@@ -81,6 +81,8 @@
 ## Introduction
 
 ### Goal
+Yedidim organization has been working since 1991 for the sake of children and teens in danger. Yedidim is non-profit and works with 3500 volunteers. The organization supports up to 6000 children annually, who will be the users of the application.
+
 We are making an Android based application for Yedidim(More information in SRS External document) . The application will be shared between the operator and the users(The team). The operator will decide the teams number, navigational zone and difficulty. Each team will get a zone to navigate with attached missions, each team will have to solve missions in order to progress. Each team will have a team leader who will be handling answering the questions.       
 
 ### Scope
