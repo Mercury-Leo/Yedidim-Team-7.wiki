@@ -183,6 +183,14 @@ The app will start out with a screen which will need a team name and start butto
 
 ![prototype](https://i.imgur.com/PV20O5t.jpg)
 
+Once the team is ready and everyone are signed in, you can start the navigation and you'll get a map with all the missions and timers.
+
+![prototype 2](https://i.imgur.com/gLCRKz1.jpg)
+
+The users can open a menu with more options.
+
+![prototype](https://i.imgur.com/jD8fDab.jpg)
+
 ## Requirements Table
 
 | Requirements | Type  | Use case | Severity  |
