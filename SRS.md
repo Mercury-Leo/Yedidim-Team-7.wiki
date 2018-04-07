@@ -54,7 +54,7 @@
 
 -- 6.2 [Hardware Requirements](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#hardware-requirements)
 
--- 6.3 [Additional Requirements](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#other--non-functional-requirements)
+-- 6.3 [Additional Requirements](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#additional-requirements)
 
 ### 7. User Interface Prototype
 
