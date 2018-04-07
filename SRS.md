@@ -120,16 +120,18 @@ The following content will be a more in depth view about the application.
 
 ### Main Use-case Diagram
 
+#Location Use case
 ![Use case 1](https://i.imgur.com/2Ijrubu.png)
 
+#Logging in Use case
 ![Use case 2](https://i.imgur.com/kHeOvoL.png)
 
 ### UC1
 |      |                        |
 | ----- | --------------------- |
-| Name | My location |
+| Name | Location |
 | Main actor | User |
-| Objective | Checks the users current location. |
+| Objective | Checks the users current location and various navigation tools. |
 | Scope | GPS server, User |
 | Interest holders | User - Get its current location. Admin - Get the users locations if needed. |
 | Description | An option for the user to get the current location when needed. |
@@ -141,15 +143,15 @@ The following content will be a more in depth view about the application.
 
 |      |                        |
 | ----- | --------------------- |
-| Name | Get group table |
-| Main actor | Admin |
-| Objective | Get a table of all the teams. |
+| Name | Log-in |
+| Main actor | Users |
+| Objective | Log in the teams to navigation game and start navigation. |
 | Scope | GPS server, User & Admin. |
-| Interest holders | Admin - Get the table. |
-| Description | The Admin can get a table of all the teams and see where every team members are located. |
-| Trigger | When the Admin presses the button to receive the Table. |
+| Interest holders | Admin - give the users a code to enter a team. User - Enter a team and start navigation. |
+| Description | Logging in to a team and starting navigation. |
+| Trigger | When the users log in and are ready to start navigation. |
 | Pre-conditions | Have at least one team connected and playing. |
-| Successful completion | When the Admin gets the correct table of all the teams and can access the locations.  |
+| Successful completion | When all the teams users are connected and playing. |
 
 ## User Stories
 
@@ -200,15 +202,15 @@ The users get missions based on the location and the team leader can enter the a
 
 |#|Requirement|Type|Source|Rank|Effort(in days)|
 |----|----|----|----|----|----|
-|1|Enter navigation point |Function|UC2|3|3|
-|2|Get my location|Function|UC2|2|3|
-|3|Navigator tool|Usability|UC2|1|1|
-|4|Navigation to finish/start point|Function|UC2|3|2|
-|5|View group table|Function|UC2|1|1|
-|6|Emergency Button|Function|UC2|2|1|
-|7|Login with group name|Function|UC1|2|3|
-|8|Start navigation|Function|UC1|3|2|
-|9|Operating instructions|Usability|UC1|1|1|
-|10|Contact admin|Function|UC1|1|1|
+|1|Enter navigation point |Function|UC1|3|3|
+|2|Get my location|Function|UC1|2|3|
+|3|Navigator tool|Usability|UC1|1|1|
+|4|Navigation to finish/start point|Function|UC1|3|2|
+|5|View group table|Function|UC1|1|1|
+|6|Emergency Button|Function|UC1|2|1|
+|7|Login with group name|Function|UC2|2|3|
+|8|Start navigation|Function|UC2|3|2|
+|9|Operating instructions|Usability|UC2|1|1|
+|10|Contact admin|Function|UC2|1|1|
 |11|End navigation|Function|US4|2|2|
 |12|Mission|Function|US5|2|3|
