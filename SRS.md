@@ -179,6 +179,10 @@ The app will be Android based and will run with Android version 5.0 and up.
 
 ## User Interface Prototype
 
+The app will start out with a screen which will need a team name and start button.
+
+![prototype](https://i.imgur.com/PV20O5t.jpg)
+
 ## Requirements Table
 
 | Requirements | Type  | Use case | Severity  |
