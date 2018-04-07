@@ -137,7 +137,7 @@ The following content will be a more in depth view about the application.
 
 ### Environmental Requirements
 
--- 
+The app will be Android based and will run with Android version 5.0 and up. 
 
 ### Hardware Requirements
 *  Android OS version 5.0 and up. 
