@@ -3,15 +3,15 @@ Welcome to the Project-Yedidim-Team-7 wiki!
 
 |#|Requirement|Type|Source|Rank|Effort(in days)|
 |----|----|----|----|----|----|
-|1|Enter navigation point |SDFGH|ASDFGH|ASDFASDF|ASDFSD|
-|2|Get my location|SDFGH|ASDFGH|ASDFASDF|ASDFSD|
-|3|Navigator tool|SDFGH|ASDFGH|ASDFASDF|ASDFSD|
-|4|Navigation to finish/start point|SDFGH|ASDFGH|ASDFASDF|ASDFSD|
-|5|View group table|SDFGH|ASDFGH|ASDFASDF|ASDFSD|
-|6|Emergency Button|SDFGH|ASDFGH|ASDFASDF|ASDFSD|
-|7|Login with group name|SDFGH|ASDFGH|ASDFASDF|ASDFSD|
-|8|Start navigation|SDFGH|ASDFGH|ASDFASDF|ASDFSD|
-|9|Operating instructions|SDFGH|ASDFGH|ASDFASDF|ASDFSD|
-|10|Contact admin|SDFGH|ASDFGH|ASDFASDF|ASDFSD|
-|11|End navigation|SDFGH|ASDFGH|ASDFASDF|ASDFSD|
-|12|Mission|SDFGH|ASDFGH|ASDFASDF|ASDFSD|
+|1|Enter navigation point |Function|UC2|3|3|
+|2|Get my location|Function|UC2|2|3|
+|3|Navigator tool|Usability|UC2|1|1|
+|4|Navigation to finish/start point|Function|3|2|ASDFSD|
+|5|View group table|Function|UC2|1|1|
+|6|Emergency Button|Function|UC2|2|1|
+|7|Login with group name|Function|UC1|2|3|
+|8|Start navigation|Function|UC1|3|2|
+|9|Operating instructions|Usability|UC1|1|1|
+|10|Contact admin|Function|UC1|1|1|
+|11|End navigation|Function|US4|2|2|
+|12|Mission|Function|US5|2|3|
