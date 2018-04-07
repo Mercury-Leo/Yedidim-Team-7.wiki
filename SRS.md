@@ -83,10 +83,18 @@
 ### Goal
 Yedidim organization has been working since 1991 for the sake of children and teens in danger. Yedidim is non-profit and works with 3500 volunteers. The organization supports up to 6000 children annually, who will be the users of the application.
 
-We are making an Android based application for Yedidim(More information in SRS External document) . The application will be shared between the operator and the users(The team). The operator will decide the teams number, navigational zone and difficulty. Each team will get a zone to navigate with attached missions, each team will have to solve missions in order to progress. Each team will have a team leader who will be handling answering the questions.       
+We are making an Android based application for Yedidim(More information in SRS External document) . The application will be shared between the operator and the users(The team). The operator will decide the teams number, navigational zone and difficulty. Each team will get a zone to navigate with attached missions, each team will have to solve missions in order to progress. Each team will have a team leader who will be handling answering the questions. 
+
+The application will have two parts, urban navigation and field navigation (More information on the product wiki).
 
 ### Scope
-The application will run only on Android devices and will need functioning GPS service.
+The application(For future reference 'app')  will run only on Android devices and will need functioning GPS service.
+The app will have an Admin control panel and user log in. 
+The panel components as following:
+
+User log in panel, users will enter a 5 digit code which the admins will provide. Admins will have a unique code '99999'.
+The next screen will be team registration which will need a team name and start navigation button.
+ 
 
 ### Glossary
 Admin - The handler who will manage the navigation yet not bet part of it.
