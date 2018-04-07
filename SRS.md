@@ -175,7 +175,7 @@ The app will be Android based and will run with Android version 5.0 and up.
 
 ### Additional Requirements
 
--
+We are not aware of any requirements that contradict other requirements, our requirements are clear and focused, and when we become aware of unclear or conflicting requirements, we will take care of them and adjust accordingly.
 
 ## User Interface Prototype
 
@@ -194,6 +194,8 @@ The users can open a menu with more options.
 The users get missions based on the location and the team leader can enter the answers.
 
 ![prototype 4](https://i.imgur.com/apqaEMu.jpg)
+
+
 
 ## Requirements Table
 
