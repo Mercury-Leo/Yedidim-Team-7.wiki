@@ -123,7 +123,7 @@ The following content will be a more in depth view about the application.
 
 ### Main Use-case Diagram
 
-![Use case](https://i.imgur.com/PG0T7O2.png)
+![Use case](https://i.imgur.com/kHeOvoL.png)
 
 ### UC1
 
