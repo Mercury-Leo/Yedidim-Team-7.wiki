@@ -140,6 +140,18 @@ The following content will be a more in depth view about the application.
 
 ### UC2
 
+|      |                        |
+| ----- | --------------------- |
+| Name | Get group table |
+| Main actor | Admin |
+| Objective | Get a table of all the teams. |
+| Scope | GPS server, User & Admin. |
+| Interest holders | Admin - Get the table. |
+| Description | The Admin can get a table of all the teams and see where every team members are located. |
+| Trigger | When the Admin presses the button to receive the Table. |
+| Pre-conditions | Have at least one team connected and playing. |
+| Successful completion | When the Admin gets the correct table of all the teams and can access the locations.  |
+
 ## User Stories
 
 | Story | Description |
