@@ -55,7 +55,7 @@
 
 ### 6. User Interface Prototype
 
-### 7. Requirements Table (optional)
+### 7. Requirements Table 
 
 
 
