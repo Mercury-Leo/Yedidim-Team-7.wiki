@@ -189,7 +189,11 @@ Once the team is ready and everyone are signed in, you can start the navigation 
 
 The users can open a menu with more options.
 
-![prototype](https://i.imgur.com/jD8fDab.jpg)
+![prototype 3](https://i.imgur.com/jD8fDab.jpg)
+
+The users get missions based on the location and the team leader can enter the answers.
+
+![prototype 4](https://i.imgur.com/apqaEMu.jpg)
 
 ## Requirements Table
 
