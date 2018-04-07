@@ -41,9 +41,9 @@
 
 -- 4.2 [Main Use-case Diagram](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#use-cases)
 
--- 4.3 [UC1](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#use-cases)
+-- 4.3 [UC1](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#UC1)
 
--- 4.4 [UC2](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#use-cases)
+-- 4.4 [UC2](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#UC2)
 
 ### 5. User Stories
 
