@@ -127,7 +127,15 @@ The following content will be a more in depth view about the application.
 
 ### UC1
 
--- 
+| Name | Log in with group name |
+| Main actor | 1  |
+| Objective | 2 |
+| Scope | 3 |
+| Interest holders | 4 |
+| Description | 5 |
+| Trigger | 6 |
+| Pre-conditions | 7 |
+| Successful completion | 8 |
 
 ### UC2
 
