@@ -94,7 +94,8 @@ The panel components as following:
 
 User log in panel, users will enter a 5 digit code which the admins will provide. Admins will have a unique code '99999'.
 The next screen will be team registration which will need a team name and start navigation button.
- 
+
+Navigation panel: None-admin users will have a map with all relevant information about the missions and area. Admin users will be able to see the teams locations at all times.  
 
 ### Glossary
 Admin - The handler who will manage the navigation yet not bet part of it.
