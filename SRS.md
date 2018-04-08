@@ -111,19 +111,18 @@ The following content will be a more in depth view about the application.
 
 | Actor |      Objective      |
 |---|-----------------|
-| Users | Will get a map from the server and missions based on locations.  |
+| Player | Will get a map from the server and missions based on locations.  |
 | Team Leader | Will answer the questions given per mission.|
 | Admin    | Will decide which map and questions to give out to each team. |
-| GPS Server | Will provide maps and location service. |
-| Mission Server | Will provide maps and information. |
+| Google maps | Will provide maps and location service. |
 
 ### Main Use-case Diagram
 
-#Location Use case
+#At destination
 ![Use case 1](https://i.imgur.com/2Ijrubu.png)
 
 #Logging in Use case
-![Use case 2](https://i.imgur.com/kHeOvoL.png)
+![Use case 2](https://i.imgur.com/LWQJm6X.png)
 
 ### UC1
 |      |                        |
