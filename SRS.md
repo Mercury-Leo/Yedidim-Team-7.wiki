@@ -118,7 +118,7 @@ The following content will be a more in depth view about the application.
 
 ### Main Use-case Diagram
 
-### At destination
+### During navigation
 ![Use case 1](https://i.imgur.com/iPYhhlh.png)
 
 ### Logging in Use case
