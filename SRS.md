@@ -119,7 +119,7 @@ The following content will be a more in depth view about the application.
 ### Main Use-case Diagram
 
 ### At destination
-![Use case 1](https://i.imgur.com/2Ijrubu.png)
+![Use case 1](https://i.imgur.com/iPYhhlh.png)
 
 ### Logging in Use case
 ![Use case 2](https://i.imgur.com/LWQJm6X.png)
