@@ -118,10 +118,10 @@ The following content will be a more in depth view about the application.
 
 ### Main Use-case Diagram
 
-# At destination
+### At destination
 ![Use case 1](https://i.imgur.com/2Ijrubu.png)
 
-# Logging in Use case
+### Logging in Use case
 ![Use case 2](https://i.imgur.com/LWQJm6X.png)
 
 ### UC1
