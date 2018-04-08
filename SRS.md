@@ -28,7 +28,7 @@
 
 -- 2.2 [Scope](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#introduction)
 
--- 2.3 [Glossary](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#introduction)
+-- 2.3 ![arrow](https://vignette.wikia.nocookie.net/onepiecefanfiction/images/4/41/Arrow.png/revision/latest?cb=20150515053848) [Glossary](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#introduction)
 
 -- 2.4 [Overview](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#introduction)
 
