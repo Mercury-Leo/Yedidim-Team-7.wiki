@@ -124,6 +124,10 @@ The following content will be a more in depth view about the application.
 ### Logging in Use case
 ![Use case 2](https://i.imgur.com/LWQJm6X.png)
 
+### course of Application
+
+![Use case 3](https://i.imgur.com/sYZ8ZQg.png)
+
 ### UC1
 |      |                        |
 | ----- | --------------------- |
