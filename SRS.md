@@ -127,15 +127,15 @@ The following content will be a more in depth view about the application.
 ### UC1
 |      |                        |
 | ----- | --------------------- |
-| Name | Location |
-| Main actor | User |
-| Objective | Checks the users current location and various navigation tools. |
-| Scope | GPS server, User |
-| Interest holders | User - Get its current location. Admin - Get the users locations if needed. |
-| Description | An option for the user to get the current location when needed. |
-| Trigger | When the user presses the button to receive the location. |
-| Pre-conditions | None. |
-| Successful completion | When the user requests the location and successfully receives the correct location.  |
+| Name | During navigation |
+| Main actor | Player |
+| Main Objective | Player starts navigating game -> Opens main menu -> Gets current location -> Get to destination.   |
+| Scope | Google maps, Player|
+| Interest holders | Player - Get its current location, and other location functions. Admin - Get the users locations if needed. |
+| Description | The various functions players can use while navigating.  |
+| Trigger | Once navigation starts and the main menu is available.  |
+| Pre-conditions | A group of players are logged in as a team. |
+| Successful completion | Once the players get to the destination.  |
 
 ### UC2
 
