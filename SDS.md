@@ -57,9 +57,9 @@ In case players try and use a fake-GPS application, there is our built in functi
 We will run a number of tests on the application to check a multitude of features.
 
 GPS-functions:
-1.1 In order to check that the GPS functions as intended we will use a fake GPS 3rd party application to test that the GPS functions on mission points.
-1.2 Giving out of bounds coordination's and see that the GPS wont let such inputs.
-1.3 Giving incorrect coordination's and test if Googles API tests for it.
+1..1 In order to check that the GPS functions as intended we will use a fake GPS 3rd party application to test that the GPS functions on mission points.
+1..2 Giving out of bounds coordination's and see that the GPS wont let such inputs.
+1..3 Giving incorrect coordination's and test if Googles API tests for it.
 
 Anti-Fake GPS functions:
 2.1 Use a fake GPS app and change location by random intervals and see if we can catch the app.
