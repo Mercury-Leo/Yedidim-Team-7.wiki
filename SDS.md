@@ -30,6 +30,9 @@ The following document will describe the software architecture and design of the
 ![deploy](https://i.imgur.com/K58eJqE.png)
 
 ### CRC Cards & Class Diagrams
+
+![Card 1](https://i.imgur.com/4JHsCTC.png)
+
 ### State Diagram
 
 ![state](https://i.imgur.com/40Mrpk4.png)
