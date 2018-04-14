@@ -3,13 +3,11 @@
 ## Introduction Document Goals
 
 ### Main Product Features & Capabilities
-
-## Related Documentation
-
-### Risk Management
-### user manual
-### sds
-### SDS Review Summary
+[Related Documentation]
+[Risk Management]
+[user manual]
+[sds]
+[SDS Review Summary](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS-:-review-summary) SDS Review Summary
 
 ## UML Modeling
 
