@@ -10,7 +10,7 @@ The following document will describe the software architecture and design of the
 |Capability | Description | consequences|
 | --------- | ----------- | ----------- |
 | Functioning map service | Using googles map API, the app will have a map in which the user can navigate and see information | Without the map the app itself doesnt hold its own
-|            |             |        |
+| Mission service |             |        |
 
 
 ## Related Documentation
