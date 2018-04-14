@@ -10,7 +10,9 @@ The following document will describe the software architecture and design of the
 |Capability | Description | consequences|
 | --------- | ----------- | ----------- |
 | Functioning map service | Using googles map API, the app will have a map in which the user can navigate and see information | Without the map the app itself doesnt hold its own
-| Mission service |             |        |
+| Mission service | The app will fetch missions from the mission database and show them at the location | The app will not be playable without this service. |
+| Map tools   | Tools to be working with the map such as getting your current location, team table and more  | The player wont be able to get any help on the location. |
+| Registration  | The player will get a code from the admin and register to a team  | Wont be able to part the players into groups.   |
 
 
 ## Related Documentation
