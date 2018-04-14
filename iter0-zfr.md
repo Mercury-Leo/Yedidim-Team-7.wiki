@@ -11,9 +11,9 @@
 ## Iteration Goals
 ## Team Roles
 ## Task Management
-### links to issues and boards
-### Total Estimation
-### Screen shots
+#### links to [issues]() and boards
+#### Total Estimation
+#### Screen shots
 ## Documentation
 
 Relevant docs. diagrams
