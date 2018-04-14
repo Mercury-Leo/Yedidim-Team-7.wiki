@@ -4,6 +4,14 @@
 The following document will describe the software architecture and design of the project. The document will be in depth detail about the classes and basic structure of the application. Said document will give a basic view and understanding the of the application. 
 
 ### Main Product Features & Capabilities
+
+## Main Capabilities
+
+|Capability | Description | consequences|
+| --------- | ----------- | ----------- |
+|           |             |             |
+
+
 ## Related Documentation
 * [Risk Management](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Inception#risk-management)
 * [user manual](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/User-Manual)
