@@ -5,7 +5,7 @@ The following document will describe the software architecture and design of the
 
 ### Main Product Features & Capabilities
 
-## Main Capabilities
+### Main Capabilities
 
 |Capability | Description | consequences|
 | --------- | ----------- | ----------- |
