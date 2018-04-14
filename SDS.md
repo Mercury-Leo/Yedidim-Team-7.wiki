@@ -1,6 +1,7 @@
 # SDS - Software Design Specification
 
 ## Introduction Document Goals
+The following document will describe the software architecture and design of the project. The document will be in depth detail about the classes and basic structure of the application. Said document will give a basic view and understanding the of the application. 
 
 ### Main Product Features & Capabilities
 ## Related Documentation
