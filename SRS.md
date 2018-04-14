@@ -218,7 +218,7 @@ The users get missions based on the location and the team leader can enter the a
 We are using the site Monday to assign work to each team member and keep track on what is being done.
 More can be seen on the following picture
 
-!(Monday)[https://imgur.com/nCTIkTM]
+!(Monday)[https://i.imgur.com/nCTIkTM.jpg]
 
 ## Requirements Table
 
