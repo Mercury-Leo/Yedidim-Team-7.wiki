@@ -60,6 +60,8 @@
 ### 7. Requirements Table 
 --7.1 [Requirements Table](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#requirements-table)
 
+### 8. Current Efforts
+--8.1 [Team's efforts](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#current-efforts)
 
 ***
 
@@ -214,11 +216,6 @@ The users get missions based on the location and the team leader can enter the a
 
 ![prototype 4](https://i.imgur.com/apqaEMu.jpg)
 
-## Current Efforts
-We are using the site Monday to assign work to each team member and keep track on what is being done.
-More can be seen on the following picture
-
-![monday](https://i.imgur.com/nCTIkTM.jpg)
 
 ## Requirements Table
 
@@ -236,3 +233,9 @@ More can be seen on the following picture
 |10|Contact admin|Function|UC2|1|1|
 |11|End navigation|Function|US4|2|2|
 |12|Mission|Function|US5|2|3|
+
+## Current Efforts
+We are using the site Monday to assign work to each team member and keep track on what is being done.
+More can be seen on the following picture
+
+![monday](https://i.imgur.com/nCTIkTM.jpg)
