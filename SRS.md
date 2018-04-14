@@ -214,7 +214,11 @@ The users get missions based on the location and the team leader can enter the a
 
 ![prototype 4](https://i.imgur.com/apqaEMu.jpg)
 
+## Current Efforts
+We are using the site Monday to assign work to each team member and keep track on what is being done.
+More can be seen on the following picture
 
+!(Monday)[https://imgur.com/nCTIkTM]
 
 ## Requirements Table
 
