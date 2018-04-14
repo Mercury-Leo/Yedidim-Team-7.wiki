@@ -155,6 +155,19 @@ The following content will be a more in depth view about the application.
 | Pre-conditions | Get team code from admin. |
 | Successful completion | When the user finished and get to the main menu. |
 
+### UC3
+|      |                        |
+| ----- | --------------------- |
+| Name | Course of application  |
+| Main actor | Player |
+| Main Objective | Player starts navigating game -> Opens main menu -> Gets current location -> Get to destination.   |
+| Scope | Google maps, Player|
+| Interest holders | Player - Get missions and play with the app. Admin - Get the users locations if needed. |
+| Description | The various functions players can use while navigating.  |
+| Trigger | Once navigation starts and the main menu is available.  |
+| Pre-conditions | A group of players are logged in as a team. |
+| Successful completion | Once the players get to the destination.  |
+
 ## User Stories
 | Story | Description |
 | ----- | ----------- |
