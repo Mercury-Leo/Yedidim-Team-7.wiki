@@ -23,9 +23,7 @@ The following document will describe the software architecture and design of the
 * [SDS Review Summary](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS-:-review-summary)
 ## UML Modeling
 
-
-
-(Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
+![UML](https://i.imgur.com/tcjhXVx.png)
 
 ### Deployment Diagrams
 
@@ -57,20 +55,19 @@ In case players try and use a fake-GPS application, there is our built in functi
 We will run a number of tests on the application to check a multitude of features.
 
 GPS-functions:
-1.
 *  In order to check that the GPS functions as intended we will use a fake GPS 3rd party application to test that the GPS functions on mission points.
 *  Giving out of bounds coordination's and see that the GPS wont let such inputs.
 *  Giving incorrect coordination's and test if Googles API tests for it.
 
 Anti-Fake GPS functions:
-2.  * Use a fake GPS app and change location by random intervals and see if we can catch the app.
-2.  * Change location by more than 60 meters.
+* Use a fake GPS app and change location by random intervals and see if we can catch the app.
+* Change location by more than 60 meters.
 
 Mission functions:
-3.  * Write test plan to solve ~100 missions.
-3.  * Same as test 3.2 but for failed missions.
+* Write test plan to solve ~100 missions.
+* Same as test 3.2 but for failed missions.
 
 Menu functions: 
-4.  *
+* 
 
 ### Wireframes
