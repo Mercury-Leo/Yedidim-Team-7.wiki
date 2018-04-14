@@ -35,6 +35,8 @@ The following document will describe the software architecture and design of the
 
 ![Card 2](https://i.imgur.com/ETsye8R.png)
 
+![Card 3](https://i.imgur.com/tUWsAz7.png)
+
 ### State Diagram
 
 ![state](https://i.imgur.com/40Mrpk4.png)
