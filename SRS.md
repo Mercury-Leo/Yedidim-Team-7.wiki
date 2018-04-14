@@ -121,7 +121,7 @@ The following content will be a more in depth view about the application.
 ### During navigation
 ![Use case 1](https://i.imgur.com/iPYhhlh.png)
 
-### Logging in Use case
+### Registration
 ![Use case 2](https://i.imgur.com/LWQJm6X.png)
 
 ### course of Application
@@ -145,15 +145,15 @@ The following content will be a more in depth view about the application.
 
 |      |                        |
 | ----- | --------------------- |
-| Name | Log-in |
+| Name | Registration |
 | Main actor | Users |
-| Objective | Log in the teams to navigation game and start navigation. |
-| Scope | GPS server, User & Admin. |
-| Interest holders | Admin - give the users a code to enter a team. User - Enter a team and start navigation. |
-| Description | Logging in to a team and starting navigation. |
-| Trigger | When the users log in and are ready to start navigation. |
-| Pre-conditions | Have at least one team connected and playing. |
-| Successful completion | When all the teams users are connected and playing. |
+| Objective | The course of action the users takes to register to the application. |
+| Scope | Users, Database |
+| Interest holders | Admin - See the that user logged in. User - Register to a team. |
+| Description | The actions user takes to register to a team. |
+| Trigger | Once the user gets a code from the admin and can register to a team. |
+| Pre-conditions | Get team code from admin. |
+| Successful completion | When the user finished and get to the main menu. |
 
 ## User Stories
 | Story | Description |
