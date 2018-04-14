@@ -35,7 +35,14 @@ The following document will describe the software architecture and design of the
 The mission data will be kept on a remote server (Such as firebase) in which all types of missions will be stored.
 The mission data will be pulled from the server once and be kept on the app til exit.
 
+The server will hold the following files:
+* Team_list - Will be the list of the teams in the game.
+* Mission_type - The type of the mission the admin requests. 
+
 ### Non-functional Requirements
 ### Security
+
+In-app security 
+
 ### Initial Test Plan (optional)
 ### Wireframes
