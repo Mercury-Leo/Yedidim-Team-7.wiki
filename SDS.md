@@ -32,7 +32,10 @@ The following document will describe the software architecture and design of the
 ![deploy](https://i.imgur.com/K58eJqE.png)
 
 ### CRC Cards & Class Diagrams
-### Behaviour : Sequence and/or State Diagrams
+### State Diagram
+
+![state](https://i.imgur.com/40Mrpk4.png)
+
 ### Persistence
 
 The mission data will be kept on a remote server (Such as firebase) in which all types of missions will be stored.
