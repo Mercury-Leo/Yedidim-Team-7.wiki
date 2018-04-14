@@ -52,5 +52,20 @@ User security is handled from the server. Each team gets a special pass from the
 Each team member count is entered beforehand so no outer players could try and log in.
 In case players try and use a fake-GPS application, there is our built in function with machine learning which checks for fake-GPS and in case a player does use it, the app will stop til its deactivated.  
 
-### Initial Test Plan (optional)
+### Initial Test Plan
+
+We will run a number of tests on the application to check a multitude of features.
+
+GPS-functions:
+1. In order to check that the GPS functions as intended we will use a fake GPS 3rd party application to test that the GPS functions on mission points.
+2. Giving out of bounds coordination's and see that the GPS wont let such inputs.
+3. Giving incorrect coordination's and test if Googles API tests for it.
+
+Anti-Fake GPS functions:
+1. Use a fake GPS app and change location by random intervals and see if we can catch the app.
+2. Change location by more than 60 meters.
+
+Mission server:
+1.   
+
 ### Wireframes
