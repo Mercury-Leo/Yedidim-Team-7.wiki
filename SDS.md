@@ -31,6 +31,10 @@ The following document will describe the software architecture and design of the
 ### CRC Cards & Class Diagrams
 ### Behaviour : Sequence and/or State Diagrams
 ### Persistence
+
+The mission data will be kept on a remote server (Such as firebase) in which all types of missions will be stored.
+The mission data will be pulled from the server once and be kept on the app til exit.
+
 ### Non-functional Requirements
 ### Security
 ### Initial Test Plan (optional)
