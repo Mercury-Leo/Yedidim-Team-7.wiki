@@ -28,6 +28,9 @@ The following document will describe the software architecture and design of the
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
 ### Deployment Diagrams
+
+![deploy](https://i.imgur.com/K58eJqE.png)
+
 ### CRC Cards & Class Diagrams
 ### Behaviour : Sequence and/or State Diagrams
 ### Persistence
@@ -42,7 +45,9 @@ The server will hold the following files:
 ### Non-functional Requirements
 ### Security
 
-In-app security 
+User security is handled from the server. Each team gets a special pass from the server which is given to each member.
+Each team member count is entered beforehand so no outer players could try and log in.
+In case players try and use a fake-GPS application, there is our built in function with machine learning which checks for fake-GPS and in case a player does use it, the app will stop til its deactivated.  
 
 ### Initial Test Plan (optional)
 ### Wireframes
