@@ -8,7 +8,7 @@ Welcome to the Project-Yedidim-Team-7 wiki!
 
 |Responsibilities|collaborators|
 |----|----|
-| * scsdcsdsdcsddceddcacea|adcewdcwedcwedfcwedcewdc|
+|*  scsdcsdsdcsddceddcacea * vfdvdfvdf * fdvdfvdfvdf|adcewdcwedcwedfcwedcewdc|
 
 ### Class : Players
 
