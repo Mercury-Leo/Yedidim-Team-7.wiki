@@ -62,14 +62,14 @@ GPS-functions:
 1.  * Giving incorrect coordination's and test if Googles API tests for it.
 
 Anti-Fake GPS functions:
-2.  1. Use a fake GPS app and change location by random intervals and see if we can catch the app.
-2.  2. Change location by more than 60 meters.
+2.  * Use a fake GPS app and change location by random intervals and see if we can catch the app.
+2.  * Change location by more than 60 meters.
 
 Mission functions:
-3.  1. Write test plan to solve ~100 missions.
-3.  2. Same as test 3.2 but for failed missions.
+3.  * Write test plan to solve ~100 missions.
+3.  * Same as test 3.2 but for failed missions.
 
 Menu functions: 
-4.  1.
+4.  *
 
 ### Wireframes
