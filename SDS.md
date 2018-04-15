@@ -75,6 +75,10 @@ Mission functions:
 * Same as test 3.2 but for failed missions.
 
 Menu functions: 
-* 
+* Check if the Team button gets all the data and shows it correctly.
+* Press the emergency button and test that it does contact the Admin automatically.
+* Check if the adding manual coordination's indeed shows up on the map and is inbound. 
+* Press the end navigation button and see that it sends the player to the end mission.
+* Press my location button and see that it indeed shows the player its location.  
 
 ### Wireframes
