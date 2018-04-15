@@ -1,4 +1,4 @@
-# Iteration 0 - Zero Feature Release
+# Iteration 1 - Minimum viable product
 ### Content
 * [Iteration Goals]()
 * [Team Roles]()
