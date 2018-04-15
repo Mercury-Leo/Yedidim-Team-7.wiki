@@ -26,4 +26,4 @@ Relevant docs. diagrams
 
 ## Next Iteration Planning
 
-* Link to [Iter1-MVP-XXX]() page
+* Link to [Iter2-MVP-XXX]() page
