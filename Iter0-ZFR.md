@@ -39,7 +39,7 @@ Relevant documents can be seen on the product [page](https://github.com/Mercury-
 
 ## Prototype
  
-Information about the prototype can be seen on this [page](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#user-interface-prototype)
+Information about the prototype can be seen on this [page](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#user-interface-prototype).
 
 ## Meeting Summaries
 
