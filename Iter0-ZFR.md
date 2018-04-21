@@ -11,7 +11,7 @@
 ## Iteration Goals
 ## Team Roles
 ## Task Management
-#### links to [issues]() and boards
+#### links to [issues](https://github.com/Mercury-Leo/Yedidim-Team-7/issues) and [boards](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1)
 #### Total Estimation
 #### Screen shots
 ## Documentation
