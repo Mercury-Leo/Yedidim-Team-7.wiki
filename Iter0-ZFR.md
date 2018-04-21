@@ -33,7 +33,7 @@ The estimation for each iteration can be seen in the [milestones](https://github
 #### Screen shots
 ## Documentation
 
-Relevant docs. diagrams
+Relevant documents can be seen on the product [page](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Product).
 
 ## Meeting Summaries
 
