@@ -32,7 +32,11 @@ Relevant docs. diagrams
 ## Retrospective
 
 ### Process, Methods & Tools
-
+ 
+* Eclipse
+* Android Studio
+* Xcode
+* intel ij id
 ## Next Iteration Planning
 
 * Link to [Iter1-MVP-XXX](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iteration-1---MVP) page
