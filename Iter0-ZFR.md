@@ -26,9 +26,10 @@
 [Mercury-Finnegan](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#mercury-finnegan-male-lives-in-jerusalem-22-years-old) Is in charge of the Admin desktop application which will be the command center in which the Admins will control the game data sent to the server. Mercury is also in charge of the Player menu class which is the logic of all the tools the user needs while using the application.  
 ## Task Management
 #### 
-The issues which every team member gets can be seen in the following link [issues](https://github.com/Mercury-Leo/Yedidim-Team-7/issues)  
-The Kanban which gives tasks for every team member and the current progress can be seen in the following link [boards](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1)
+The issues which every team member gets can be seen in the following link [issues](https://github.com/Mercury-Leo/Yedidim-Team-7/issues).  
+The Kanban which gives tasks for every team member and the current progress can be seen in the following link [boards](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1).
 #### Total Estimation
+The estimation for each iteration can be seen in the [milestones](https://github.com/Mercury-Leo/Yedidim-Team-7/milestones).
 #### Screen shots
 ## Documentation
 
