@@ -46,7 +46,7 @@ Relevant docs. diagrams
 * Xcode
 * intel ij idea  
 * photoshop
-*starUML
+* starUML
 
 ## Next Iteration Planning
 
