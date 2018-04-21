@@ -15,6 +15,7 @@ The goal of this iteration is to/
 ## Team Roles
 
 [schlomo-cohen](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#schlomo-cohen-male-lives-in-jerusalem-26-years-old)
+</br>
 [ori-ben-shitrit](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#ori-ben-shitrit-male-lives-in-jerusalem-26-years-old)
 [osher-siman-tov](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#osher-siman-tov-male-lives-in-jerusalem-26-years-old)
 [omer-moshe](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#omer-moshe-male-lives-in-jerusalem-27-years-old)
