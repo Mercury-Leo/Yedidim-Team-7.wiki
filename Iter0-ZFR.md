@@ -14,11 +14,11 @@ The goal of this iteration is to/
 
 ## Team Roles
 
-[schlomo-cohen](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#schlomo-cohen-male-lives-in-jerusalem-26-years-old) Will handle the Main (As seen in the UML in the SDS) which is in charge of all the connections to the server and to the other classes.    
-[ori-ben-shitrit](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#ori-ben-shitrit-male-lives-in-jerusalem-26-years-old)  
-[osher-siman-tov](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#osher-siman-tov-male-lives-in-jerusalem-26-years-old) Working together with Schlomo on the main.  
-[omer-moshe](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#omer-moshe-male-lives-in-jerusalem-27-years-old) Is in charge mission class, the way missions are handled, and how the missions data is handled from the server.   
-[mercury-finnegan](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#mercury-finnegan-male-lives-in-jerusalem-22-years-old) Is in charge of the Admin desktop application which will be the command center in which the Admins will control the game data sent to the server. Mercury is also in charge of the Player menu class which is the logic of all the tools the user needs while using the application.  
+[Schlomo Cohen](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#schlomo-cohen-male-lives-in-jerusalem-26-years-old) Will handle the Main (As seen in the UML in the SDS) which is in charge of all the connections to the server and to the other classes.    
+[Ori Ben Shitrit](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#ori-ben-shitrit-male-lives-in-jerusalem-26-years-old)  
+[Osher Siman Tov](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#osher-siman-tov-male-lives-in-jerusalem-26-years-old) Working together with Schlomo on the main.  
+[Omer Moshe](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#omer-moshe-male-lives-in-jerusalem-27-years-old) Is in charge mission class, the way missions are handled, and how the missions data is handled from the server.   
+[Mercury-Finnegan](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#mercury-finnegan-male-lives-in-jerusalem-22-years-old) Is in charge of the Admin desktop application which will be the command center in which the Admins will control the game data sent to the server. Mercury is also in charge of the Player menu class which is the logic of all the tools the user needs while using the application.  
 ## Task Management
 #### links to [issues](https://github.com/Mercury-Leo/Yedidim-Team-7/issues) and [boards](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1)
 #### Total Estimation
