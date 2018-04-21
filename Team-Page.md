@@ -10,15 +10,15 @@ for "Yedidim association" as a part of a preparatory program for the army, keep 
 ## Dirversity
 
  
-# <ins>Schlomo Cohen</ins> Male, lives in Jerusalem, 26 years old
+#### <ins>Schlomo Cohen</ins> Male, lives in Jerusalem, 26 years old
 
-# <ins>Ori Ben Shitrit</ins> Male, lives in Jerusalem, 26 years old
+#### <ins>Ori Ben Shitrit</ins> Male, lives in Jerusalem, 26 years old
 
-# <ins>Osher Siman-Tov</ins> Male, lives in Jerusalem, 26 years old
+#### <ins>Osher Siman-Tov</ins> Male, lives in Jerusalem, 26 years old
 
-# <ins>Omer Moshe</ins> Male, lives in Jerusalem, 27 years old
+#### <ins>Omer Moshe</ins> Male, lives in Jerusalem, 27 years old
 
-# <ins>Mercury Finnegan</ins> Male, lives in Jerusalem, 22 years old 
+#### <ins>Mercury Finnegan</ins> Male, lives in Jerusalem, 22 years old 
 
 ## Education
 
