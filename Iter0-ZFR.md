@@ -31,9 +31,15 @@ The Kanban which gives tasks for every team member and the current progress can 
 #### Total Estimation
 The estimation for each iteration can be seen in the [milestones](https://github.com/Mercury-Leo/Yedidim-Team-7/milestones).
 #### Screen shots
+
+
 ## Documentation
 
 Relevant documents can be seen on the product [page](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Product).
+
+## Prototype
+ 
+Information about the prototype can be seen on this [page](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#user-interface-prototype)
 
 ## Meeting Summaries
 
