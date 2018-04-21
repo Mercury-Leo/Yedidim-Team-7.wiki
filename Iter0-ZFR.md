@@ -1,4 +1,4 @@
-# Iteration 1 - Minimum viable product
+# Iteration 0 - Zero Feature Release
 ### Content
 * [Iteration Goals]()
 * [Team Roles]()
@@ -26,4 +26,4 @@ Relevant docs. diagrams
 
 ## Next Iteration Planning
 
-* Link to [Iter2-MVP-XXX]() page
+* Link to [Iter1-MVP-XXX]() page
