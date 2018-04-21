@@ -1,7 +1,7 @@
 # Iteration 0 - Zero Feature Release
 ### Content
 * [Iteration Goals](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter0-ZFR#iteration-goals)
-* [Team Roles]()
+* [Team Roles](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter0-ZFR#team-roles)
 * [Task Management]()
 * [Documentation]()
 * [Meeting Summaries]()
