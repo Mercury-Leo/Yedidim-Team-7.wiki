@@ -44,7 +44,10 @@ Relevant docs. diagrams
 * Eclipse
 * Android Studio
 * Xcode
-* intel ij idea
+* intel ij idea  
+* photoshop
+*starUML
+
 ## Next Iteration Planning
 
 * Link to [Iter1--START_CODE-MVP](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iteration-1---MVP) page
