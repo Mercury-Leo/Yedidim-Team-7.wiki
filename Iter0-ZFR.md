@@ -23,7 +23,9 @@
 [Ori Ben Shitrit](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#ori-ben-shitrit-male-lives-in-jerusalem-26-years-old)  
 [Osher Siman Tov](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#osher-siman-tov-male-lives-in-jerusalem-26-years-old) Working together with Schlomo on the main.  
 [Omer Moshe](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#omer-moshe-male-lives-in-jerusalem-27-years-old) Is in charge mission class, the way missions are handled, and how the missions data is handled from the server.   
-[Mercury-Finnegan](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#mercury-finnegan-male-lives-in-jerusalem-22-years-old) Is in charge of the Admin desktop application which will be the command center in which the Admins will control the game data sent to the server. Mercury is also in charge of the Player menu class which is the logic of all the tools the user needs while using the application.  
+[Mercury-Finnegan](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Team-Page#mercury-finnegan-male-lives-in-jerusalem-22-years-old) Is in charge of the Admin desktop application which will be the command center in which the Admins will control the game data sent to the server. Mercury is also in charge of the Player menu class which is the logic of all the tools the user needs while using the application. 
+
+More information can be seen on the (issues)[]. 
 ## Task Management
 #### 
 The issues which every team member gets can be seen in the following link [issues](https://github.com/Mercury-Leo/Yedidim-Team-7/issues).  
