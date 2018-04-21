@@ -2,7 +2,7 @@
 ### Content
 * [Iteration Goals](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter0-ZFR#iteration-goals)
 * [Team Roles](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter0-ZFR#team-roles)
-* [Task Management]()
+* [Task Management](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter0-ZFR#task-management)
 * [Documentation]()
 * [Meeting Summaries]()
 * [Retrospective]()
