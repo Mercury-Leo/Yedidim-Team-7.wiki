@@ -44,7 +44,7 @@ Relevant documents can be seen on the product [page](https://github.com/Mercury-
 Information about the prototype can be seen on this [page](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/SRS#user-interface-prototype).
 
 ## Meeting Summaries
-In this meeting we discussed about the UML of the project and the different classes that needed to be done in this session. We divided the tasks(methods) between the team members.  The conclusion of the meeting can be watched by using this [link](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter0-ZFR#team-roles):  
+In this meeting we discussed about the UML of the project and the different classes that needed to be done in this session. We divided the tasks(methods) between the team members.  The conclusion of the meeting can be watched by using this [link](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter0-ZFR#team-roles).
 
 ## Retrospective
 
