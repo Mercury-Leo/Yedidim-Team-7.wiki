@@ -7,7 +7,7 @@
 * [Meeting Summaries](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter0-ZFR#meeting-summaries)
 * [Retrospective](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter0-ZFR#retrospective)
 * [Process, Methods & Tools](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter0-ZFR#process-methods--tools)
-* [Next Iteration Planning]()
+* [Next Iteration Planning](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter0-ZFR#next-iteration-planning)
 ## Iteration Goals
 
 1. Planning of the main tasks that will be divided among the members of the group  
