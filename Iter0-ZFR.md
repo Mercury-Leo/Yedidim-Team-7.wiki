@@ -10,12 +10,12 @@
 * [Next Iteration Planning]()
 ## Iteration Goals
 
-1. Planning of the main tasks that will be divided among the members of the group<br>
-2.Sort the tasks according to priorities and attach them to their iteration.<br>
-3.Planning the first round using the Scram method<br>
-4.First documentation<br>
-5.Display our Prototype <br>
-6.Start using the version control system<br>
+1. Planning of the main tasks that will be divided among the members of the group  
+2.Sort the tasks according to priorities and attach them to their iteration.  
+3.Planning the first round using the Scram method  
+4.First documentation  
+5.Display our Prototype  
+6.Start using the version control system  
 
 ## Team Roles
 
