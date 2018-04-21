@@ -1,4 +1,4 @@
-How To Use "The Race To Yedidim" App:
+## How To Use "The Race To Yedidim" App:
 
 * When the user enter to the application on the first page of the application:
 The user is prompted to enter a group code, each group has a different code, and then click on Sign In, the user will then go to the second page and he will need to enter the group information. In addition, the user has the option to view instructions for mission.
