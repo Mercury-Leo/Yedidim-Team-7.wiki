@@ -26,4 +26,4 @@ Relevant docs. diagrams
 
 ## Next Iteration Planning
 
-* Link to [Iter1-MVP-XXX]() page
+* Link to [Iter1-MVP-XXX](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iteration-1---MVP) page
