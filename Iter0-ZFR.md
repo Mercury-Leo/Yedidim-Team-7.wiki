@@ -63,12 +63,12 @@ In this meeting we discussed about the UML of the project and the different clas
 
 Preview of Iter1 : 
  
- in the next interation we will focus on:
+ In the next interation we will focus on:
   The admin app in windows:
-    -xml   
-    -Start code  
-    - finish the Design 
+    * xml   
+    * Start code  
+    * finish the Design 
   The player app in android :  
-    -continue to work on the main class 
-    -start the Design 
-    -do the player class 
+    * continue to work on the main class 
+    * start the Design 
+    * do the player class 
