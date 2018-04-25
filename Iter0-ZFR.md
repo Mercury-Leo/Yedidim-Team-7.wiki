@@ -59,4 +59,4 @@ In this meeting we discussed about the UML of the project and the different clas
 
 ## Next Iteration Planning
 
-* Link to [Iter1--START_CODE-MVP](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iteration-1---MVP) page
+* Link to [Iter1--START_CODE-MVP](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter1---MVP) page
