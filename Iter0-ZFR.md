@@ -60,3 +60,15 @@ In this meeting we discussed about the UML of the project and the different clas
 ## Next Iteration Planning
 
 * Link to [Iter1--START_CODE-MVP](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter1---MVP) page
+
+Preview of Iter1 : 
+ 
+ in the next interation we will focus on:
+  The admin app in windows:
+    -xml   
+    -Start code  
+    - finish the Design 
+  The player app in android :  
+    -continue to work on the main class 
+    -start the Design 
+    -do the player class 
