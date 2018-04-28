@@ -45,8 +45,8 @@ Learning the API of GOOGLE MAPS and knows how to work with.
 |[Mercury](https://github.com/mercury-leo)| [Continue the Admin app](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009261) |
 |[Omer](https://github.com/omerm80)| [Finish the class Mission](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009475) |
  |[Ori](https://github.com/oribn)| [Start the class PlayerMenu](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009321) |
- |[Osher](https://github.com/oshersi) [Schlomo](https://github.com/schlomo55)| [Continue the class Main](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009447) |
-|[Schlomo](https://github.com/schlomo55)| [Task (Xml)](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/16) |
+ |[Osher](https://github.com/oshersi), [Schlomo](https://github.com/schlomo55)| [Continue the class Main](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009447) |
+|[Schlomo](https://github.com/schlomo55)| [start the Xml (Android)](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/16) |
 
 #### Screen shots
 
