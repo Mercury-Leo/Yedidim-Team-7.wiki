@@ -28,7 +28,7 @@ Learning the API of GOOGLE MAPS and knows how to work with.
 
 ## Team Roles
 
-| Assign To| Role  | Link | 
+| Assign To| Role  | Task | 
 |----|---|---| 
 |[Mercury](https://github.com/mercury-leo)| Continue the Admin app  | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009261) |
 |[Omer](https://github.com/omerm80)| Finish the class Mission | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009475) |
@@ -39,6 +39,14 @@ Learning the API of GOOGLE MAPS and knows how to work with.
 ## Task Management
 #### links to [issues](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1) and boards
 #### Total Estimation
+
+| Assign To| Role  |
+|----|---|---| 
+|[Mercury](https://github.com/mercury-leo)| [Continue the Admin app](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009261) |
+|[Omer](https://github.com/omerm80)| [Finish the class Mission] (https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009475) |
+ |[Ori](https://github.com/oribn)| [Start the class PlayerMenu] (https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009321) |
+ |[Osher](https://github.com/oshersi)| [Continue the class Main] (https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009447) |
+|[Schlomo](https://github.com/schlomo55)| [Continue the class Main + start the Xml (Android)](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009447) + [Task (Xml)](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/16) |
 
 #### Screen shots
 ## Documentation
