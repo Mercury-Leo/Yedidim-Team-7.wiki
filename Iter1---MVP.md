@@ -66,9 +66,9 @@ While conversing with the client using Teamviewer we mostly talk about the way h
 
 ### Process, Methods & Tools
 
- * We have almost done the Xml (Admin on windows ) using Visual Code
- * We have start the Xml (Player on Android) using Android Studio 
- * We have continue the Class Main and Mission (Player on Android) using Intellj IDEA
+ * We have almost finished the XAML (Admin application on windows ) using Visual studio.
+ * We have to start writing the XML (Player on Android) using Android Studio.
+ * We have to continue writing the Class Main and Mission (Player on Android) using Intellj IDEA.
 
 ## Next Iteration Planning
 
