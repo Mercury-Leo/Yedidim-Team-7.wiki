@@ -13,7 +13,7 @@
 ## Team Roles
 
 | Role | Assign To | Link | 
-|***|***|***| 
+|----|---|---| 
 | dfdf |[Mercury](https://github.com/mercury-leo)| fdfd |
 | ererer |[Omer]((https://github.com/omerm80)| rererer |
 | rerer |[Ori](https://github.com/oribn)| rerer |
