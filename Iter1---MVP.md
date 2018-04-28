@@ -12,6 +12,14 @@
 
 ## Team Roles
 
+| Role | Assign To | Link |
+|***|***|***|
+||[Mercury](https://github.com/mercury-leo)||
+||[Omer]((https://github.com/omerm80)||
+||[Ori](https://github.com/oribn)||
+||[Osher](https://github.com/oshersi)||
+||[Schlomo](https://github.com/schlomo55)||
+
 ## Task Management
 #### links to [issues]() and boards
 #### Total Estimation
@@ -22,13 +30,21 @@ Relevant docs. diagrams
 
 ## Meeting Summaries
 
+In our meeting (on TeamViewer) we most talk about the design of the app (Player) and we talk about how we can make the app (Admin) more easy to set a game (base on the fact the Amdin may not know anything about computer) and we start to devise the next assignment . 
+
 ## Retrospective
+
+ * qwertyu
 
 ### Process, Methods & Tools
 
+ * We have almost done the Xml (Admin on windows ) using Visual Code
+ * We have start the Xml (Player on Android) using Android Studio 
+ * We have continue the Class Main and Mission (Player on Android) using Intellj IDEA
+
 ## Next Iteration Planning
 
-* Link to [Iter2-MVP-XXX]() page
+* Link to [Iter2-MVP-XXX](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2) page
 
 In the next interation we will focus on : 
  
@@ -36,6 +52,7 @@ In the next interation we will focus on :
  * Finish the class Main 
  * Finish the class Mission
  * Do the class Player
+ * Make the Xml to the googleMaps 
  * Make our DataBase and connect to the servers 
 
 On the Admin app (Windows): 
