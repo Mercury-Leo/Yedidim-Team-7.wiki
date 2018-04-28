@@ -49,6 +49,11 @@ Learning the API of GOOGLE MAPS and knows how to work with.
 |[Schlomo](https://github.com/schlomo55)| [Continue the class Main + start the Xml (Android)](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009447) + [Task (Xml)](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/16) |
 
 #### Screen shots
+
+##### Admin application
+
+![add](https://i.imgur.com/asM6TRz.png)
+
 ## Documentation
 
 Relevant can be seen at the [product](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Product) page.
