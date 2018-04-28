@@ -51,7 +51,7 @@ In our meeting (on TeamViewer) we most talk about the design of the app (Player)
 In the next interation we will focus on : 
  
  On the player app (Android):
- * Finish the class Main 
+ * Continue the class Main 
  * Finish the class Mission
  * Do the class Player
  * Make the Xml to the googleMaps 
