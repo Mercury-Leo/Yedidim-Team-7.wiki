@@ -86,6 +86,6 @@ In the next interation we will focus on :
  * Make our DataBase and connect to the servers 
 
 On the Admin app (Windows): 
-  * Finish the Xml 
-  * Finish the code 
+  * Finish writing the design with XAML.
+  * Finish writing the connection to controllers and server connections. 
   * (Mabye) We will make a beta version  of the app 
