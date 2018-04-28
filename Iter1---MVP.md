@@ -12,8 +12,6 @@
 
 ## Iteration Goals  
 
-Goals:
-
 Our Main Goal:
 
 The MVP iteration is about a product with just basic features to satisfy early customers and provide feedback for future product development. The goal is to get a simple version of the solution out into the hands of the users to make sure that you’re on the right track and identify the highest-priority things to do next.
