@@ -19,7 +19,7 @@
 |[Mercury](https://github.com/mercury-leo)| Continue the Admin app  | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009261) |
 |[Omer](https://github.com/omerm80)| Finish the class Mission | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009475) |
  |[Ori](https://github.com/oribn)| Start the class PlayerMenu| [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009321) |
- |[Osher](https://github.com/oshersi)|| Continue the class Main   [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009447) |
+ |[Osher](https://github.com/oshersi)| Continue the class Main |  [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009447) |
 |[Schlomo](https://github.com/schlomo55)| Continue the class Main + start the Xml (Android) | [Task(Main)](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009447) + [Task (Xml)](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/16) |
 
 ## Task Management
