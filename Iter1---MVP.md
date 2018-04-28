@@ -39,7 +39,7 @@ Designing the XML.
 
 ## Task Management
 The issues which every team member gets can be seen in the following link [issues](https://github.com/Mercury-Leo/Yedidim-Team-7/issues).  
-The Kanban which gives tasks for every team member and the current progress can be seen in the following link [boards]
+The Kanban which gives tasks for every team member and the current progress can be seen in the following link [boards](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1).
 #### Total Estimation
 
 | Assign To| Role  | Time for project/per week | Time to finish taks | Insurance time |Total /per week|
