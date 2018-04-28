@@ -12,13 +12,13 @@
 
 ## Team Roles
 
-| Role | Assign To | Link |
-|***|***|***|
-||[Mercury](https://github.com/mercury-leo)||
-||[Omer]((https://github.com/omerm80)||
-||[Ori](https://github.com/oribn)||
-||[Osher](https://github.com/oshersi)||
-||[Schlomo](https://github.com/schlomo55)||
+| Role | Assign To | Link | 
+|***|***|***| 
+| |[Mercury](https://github.com/mercury-leo)| |
+| |[Omer]((https://github.com/omerm80)| |
+| |[Ori](https://github.com/oribn)| |
+| |[Osher](https://github.com/oshersi)| |
+| |[Schlomo](https://github.com/schlomo55)| |
 
 ## Task Management
 #### links to [issues]() and boards
@@ -44,7 +44,7 @@ In our meeting (on TeamViewer) we most talk about the design of the app (Player)
 
 ## Next Iteration Planning
 
-* Link to [Iter2-MVP-XXX](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2) page
+* Link to [Iter2](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2) page
 
 In the next interation we will focus on : 
  
