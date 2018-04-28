@@ -41,8 +41,8 @@ Designing the XML.
 #### links to [issues](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1) and boards
 #### Total Estimation
 
-| Assign To| Role  |
-|----|---|
+| Assign To| Role  | Time for project/per week ||||
+|----|---|---|---|---|---|
 |[Mercury](https://github.com/mercury-leo)| [Continue the Admin app](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009261) |
 |[Omer](https://github.com/omerm80)| [Finish the class Mission](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009475) |
  |[Ori](https://github.com/oribn)| [Start the class PlayerMenu](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009321) |
