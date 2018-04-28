@@ -21,8 +21,11 @@ In our product, the MVP iteration includes the user first interface , player men
 
 Sub Goals:
 
-Learning and programming both client and server sides.
 Learning the API of GOOGLE MAPS and knows how to work with.
+Learning and programming client sides that includes admin and users.
+Designing the XML.
+
+
 
 ## Team Roles
 
