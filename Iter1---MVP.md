@@ -43,11 +43,11 @@ Designing the XML.
 
 | Assign To| Role  | Time for project/per week | Time to finish taks | Insurance time |Total /per week|
 |----|---|---|---|---|---|
-|[Mercury](https://github.com/mercury-leo)| [Continue the Admin app](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009261) |---|---|---|---|
-|[Omer](https://github.com/omerm80)| [Finish the class Mission](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009475) |---|---|---|---|
- |[Ori](https://github.com/oribn)| [Start the class PlayerMenu](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009321) |---|---|---|---|
- |[Osher](https://github.com/oshersi), [Schlomo](https://github.com/schlomo55)| [Continue the class Main](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009447) |---|---|---|---|
-|[Schlomo](https://github.com/schlomo55)| [start the Xml (Android)](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/16) |---|---|---|---|
+|[Mercury](https://github.com/mercury-leo)| [Continue the Admin app](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009261) | 6 hours| 20 hours| 1 hour | 3 weeks + 2 hours|
+|[Omer](https://github.com/omerm80)| [Finish the class Mission](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009475) | 6 hours| 13 hours| 1 hour | 2 weeks + 1 hour |
+ |[Ori](https://github.com/oribn)| [Start the class PlayerMenu](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009321) | 6 hours| 14 hours | 1 hour | 2 weeks + 2 hours |
+ |[Osher](https://github.com/oshersi), [Schlomo](https://github.com/schlomo55)| [Continue the class Main](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009447) | 6 hours| 30 hours | 1 hour | 5 weeks + 1 hour |
+|[Schlomo](https://github.com/schlomo55)| [start the Xml (Android)](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/16) | 3 hours| 11 hours | 1 hour | 4 weeks |
 
 #### Screen shots
 
