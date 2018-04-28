@@ -60,7 +60,7 @@ Relevant can be seen at the [product](https://github.com/Mercury-Leo/Yedidim-Tea
 
 ## Meeting Summaries
 
-In our meeting (on TeamViewer) we most talk about the design of the app (Player) and we talk about how we can make the app (Admin) more easy to set a game (base on the fact the Amdin may not know anything about computer) and we start to devise the next assignment . 
+While conversing with the client using Teamviewer we mostly talk about the way he wants to application designed on the player side and continue to talk about how the Admins on the fields will use the application more user friendly and setting the game, even if the Admins doesnt have any knowledge in using computers as we start planning the next iteration. 
 
 ## Retrospective
 
