@@ -1,13 +1,15 @@
 # Iteration 1 - Minimum viable product
 ### Content
-* [Iteration Goals]()
-* [Team Roles]()
-* [Task Management]()
-* [Documentation]()
-* [Meeting Summaries]()
-* [Retrospective]()
-* [Process, Methods & Tools]()
-* [Next Iteration Planning]()
+* [Iteration Goals](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter1---MVP#iteration-goals)
+* [Team Roles](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter1---MVP#team-roles)
+* [Task Management](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter1---MVP#task-management)
+* [Documentation](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter1---MVP#documentation)
+* [Meeting Summaries](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter1---MVP#meeting-summaries)
+* [Retrospective](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter1---MVP#retrospective)
+* [Process, Methods & Tools](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter1---MVP#process-methods--tools)
+* [Next Iteration Planning](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter1---MVP#next-iteration-planning)
+
+
 ## Iteration Goals  
 
 ## Team Roles
