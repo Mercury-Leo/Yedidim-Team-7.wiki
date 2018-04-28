@@ -14,11 +14,11 @@
 
 | Role | Assign To | Link | 
 |----|---|---| 
-| dfdf |[Mercury](https://github.com/mercury-leo)| fdfd |
-| ererer |[Omer]((https://github.com/omerm80)| rererer |
-| rerer |[Ori](https://github.com/oribn)| rerer |
-| rerer |[Osher](https://github.com/oshersi)| ererer |
-| rerere |[Schlomo](https://github.com/schlomo55)| erere |
+| Continue the Adim app  |[Mercury](https://github.com/mercury-leo)| [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009261) |
+| Finish the class Mission  |[Omer](https://github.com/omerm80)| [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009475) |
+| Start the class PlayerMenu |[Ori](https://github.com/oribn)| [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009321) |
+| Continue the class Main   |[Osher](https://github.com/oshersi)| [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009447) |
+| Continue the class Main + start the Xml (Android) |[Schlomo](https://github.com/schlomo55)| [Task(Mission)](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009447) + [Task (Xml)] |
 
 ## Task Management
 #### links to [issues]() and boards
