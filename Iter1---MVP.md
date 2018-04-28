@@ -38,7 +38,8 @@ Designing the XML.
 |[Schlomo](https://github.com/schlomo55)| Continue the class Main + start the Xml (Android) | [Task(Main)](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009447) + [Task (Xml)](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/16) |
 
 ## Task Management
-#### links to [issues](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1) and boards
+The issues which every team member gets can be seen in the following link [issues](https://github.com/Mercury-Leo/Yedidim-Team-7/issues).  
+The Kanban which gives tasks for every team member and the current progress can be seen in the following link [boards]
 #### Total Estimation
 
 | Assign To| Role  | Time for project/per week | Time to finish taks | Insurance time |Total /per week|
