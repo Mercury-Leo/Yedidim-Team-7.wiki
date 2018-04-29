@@ -5,7 +5,6 @@
 * [Task Management](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter1---MVP#task-management)
 * [Documentation](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter1---MVP#documentation)
 * [Meeting Summaries](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter1---MVP#meeting-summaries)
-* [Retrospective](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter1---MVP#retrospective)
 * [Process, Methods & Tools](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter1---MVP#process-methods--tools)
 * [Next Iteration Planning](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter1---MVP#next-iteration-planning)
 
@@ -64,11 +63,8 @@ Relevant can be seen at the [product](https://github.com/Mercury-Leo/Yedidim-Tea
 
 While conversing with the client using Teamviewer we mostly talk about the way he wants to application designed on the player side and continue to talk about how the Admins on the fields will use the application more user friendly and setting the game, even if the Admins doesnt have any knowledge in using computers as we start planning the next iteration. 
 
-## Retrospective
 
- * qwertyu
-
-### Process, Methods & Tools
+## Process, Methods & Tools
 
  * We have almost finished the XAML (Admin application on windows ) using Visual studio.
  * We have to start writing the XML (Player on Android) using Android Studio.
