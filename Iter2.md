@@ -48,10 +48,10 @@ The Kanban which gives tasks for every team member and the current progress can 
 
 ##### Player application
 
-![add](https://imgur.com/NN92fU2)
-![add](https://imgur.com/igWXU0W)
-![add](https://imgur.com/lsGBefi)
-![add](https://imgur.com/mKqnqpe)
+[add](https://imgur.com/NN92fU2)
+[add](https://imgur.com/igWXU0W)
+[add](https://imgur.com/lsGBefi)
+[add](https://imgur.com/mKqnqpe)
 
 ## Documentation
 
