@@ -51,11 +51,11 @@ The Kanban which gives tasks for every team member and the current progress can 
 
 ![FirstPage](https://imgur.com/NN92fU2.png)
 
-[Inscription](https://imgur.com/igWXU0W)
+![Inscription](https://imgur.com/igWXU0W.png)
 
-[Map](https://imgur.com/lsGBefi)
+![Map](https://imgur.com/lsGBefi.png)
 
-[Menu](https://imgur.com/mKqnqpe)
+![Menu](https://imgur.com/mKqnqpe.png)
 
 ## Documentation
 
