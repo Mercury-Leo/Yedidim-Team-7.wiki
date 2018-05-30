@@ -1,13 +1,13 @@
 # Iteration 2
 
 ### Content
-* [Iteration Goals](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2---MVP#iteration-goals)
-* [Team Roles](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2---MVP#team-roles)
-* [Task Management](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2---MVP#task-management)
-* [Documentation](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2---MVP#documentation)
-* [Meeting Summaries](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2---MVP#meeting-summaries)
-* [Process, Methods & Tools](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2---MVP#process-methods--tools)
-* [Next Iteration Planning](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2---MVP#next-iteration-planning)
+* [Iteration Goals](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2#iteration-goals)
+* [Team Roles](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2#team-roles)
+* [Task Management](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2#task-management)
+* [Documentation](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2#documentation)
+* [Meeting Summaries](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2#meeting-summaries)
+* [Process, Methods & Tools](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2#process-methods--tools)
+* [Next Iteration Planning](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2#next-iteration-planning)
 
 
 ## Iteration Goals  
