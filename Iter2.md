@@ -12,12 +12,12 @@
 ## Iteration Goals  
 
 
-#####On the Admin app : 
+##### On the Admin app : 
 
 the goal on this iteration is to learn about Vu and is connection to firebase 
 and of course to start the Admin app 
 
-#####On the Player app : 
+##### On the Player app : 
 
 continue the XML and finish the ScoreActivity and make a beta version of the app .
 
