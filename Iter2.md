@@ -49,7 +49,7 @@ The Kanban which gives tasks for every team member and the current progress can 
 
 ###### Player application photo :
 
-[FirstPage](https://imgur.com/NN92fU2)
+![FirstPage](https://imgur.com/NN92fU2.png)
 
 [Inscription](https://imgur.com/igWXU0W)
 
@@ -64,12 +64,12 @@ Relevant can be seen at the [product](https://github.com/Mercury-Leo/Yedidim-Tea
 ## Meeting Summaries
 
 
-##### Adim side
+###### Adim side
 
  After a lot of thinking we decide that we will pass the Admin app to Vu (like Angular ) because of some problem to 
 connect and  pass data on firebase .
 
-##### Player side
+###### Player side
 
  We give our first version on the app and we receive some point to update and fix,  specially on the design .
 
