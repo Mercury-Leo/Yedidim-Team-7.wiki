@@ -86,12 +86,12 @@ connect and  pass data on firebase .
 In the next interation we will focus on : 
  
  ###### On the player app (Android):
- *relase the beta version 
 
- *make test on the app and approve it 
+ * relase the beta version 
+ * make test on the app and approve it 
 
 
 
 ##### On the Admin app (VU):
  
-continue the App and start connection with firebase 
+* continue the App and start connection with firebase 
