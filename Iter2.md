@@ -15,7 +15,7 @@
 
 ###### On the Admin app : 
 
-the goal on this iteration is to learn about Vu and is connection to firebase 
+the goal on this iteration is to learn about Vue and is connection to firebase 
 and of course to start the Admin app 
 
 ###### On the Player app : 
@@ -26,7 +26,7 @@ continue the XML and finish the ScoreActivity and make a beta version of the app
 
 | Assign To| Role  | Task | 
 |----|---|---| 
-|[Mercury](https://github.com/mercury-leo)| Start the Admin app on Vu | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/20) |
+|[Mercury](https://github.com/mercury-leo)| Start the Admin app on Vue | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/20) |
 |[Omer](https://github.com/omerm80)|  | [Task]() |
  |[Ori](https://github.com/oribn)| | [Task]() |
  |[Osher](https://github.com/oshersi)| Start the ScoreActivity |  [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/18) |
@@ -66,7 +66,7 @@ Relevant can be seen at the [product](https://github.com/Mercury-Leo/Yedidim-Tea
 
 ###### Adim side
 
- After a lot of thinking we decide that we will pass the Admin app to Vu (like Angular ) because of some problem to 
+ After a lot of thinking we decide that we will pass the Admin app to Vue (like Angular ) because of some problem to 
 connect and  pass data on firebase .
 
 ###### Player side
@@ -75,7 +75,7 @@ connect and  pass data on firebase .
 
 ## Process, Methods & Tools
 
- * Start to work on the Amin app on VU 
+ * Start to work on the Amin app on VUE 
  * We have to start writing the XML (Player on Android) using Android Studio.
  * We have to continue writing \ (Player on Android) using Intellj IDEA.
 
@@ -92,6 +92,6 @@ In the next interation we will focus on :
 
 
 
-###### On the Admin app (VU):
+###### On the Admin app (VUE):
  
 * continue the App and start connection with firebase 
