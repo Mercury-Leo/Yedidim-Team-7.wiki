@@ -38,7 +38,7 @@ The Kanban which gives tasks for every team member and the current progress can 
 
 | Assign To| Role  | Time for project/per week | Time to finish taks | Insurance time |Total /per week|
 |----|---|---|---|---|---|
-|[Mercury](https://github.com/mercury-leo)| [Start the Admin app]() | 6 hours| 12 hours| 1 hour | 2 weeks|
+|[Mercury](https://github.com/mercury-leo)| [Start the Admin app]() | 6 hours| 11 hours| 1 hour | 2 weeks|
 |[Omer](https://github.com/omerm80)| []() | 6 hours| 11 hours| 1 hour | 2 weeks  |
  |[Ori](https://github.com/oribn)| []() | 6 hours| 11 hours | 1 hour | 2 weeks  |
  |[Osher](https://github.com/oshersi)| [Start the ScoreActivity]() | 6 hours| 11 hours | 1 hour | 2 weeks |
@@ -48,7 +48,10 @@ The Kanban which gives tasks for every team member and the current progress can 
 
 ##### Player application
 
-![add](https://i.imgur.com/asM6TRz.png)
+![add](https://imgur.com/NN92fU2)
+![add](https://imgur.com/igWXU0W)
+![add](https://imgur.com/lsGBefi)
+![add](https://imgur.com/mKqnqpe)
 
 ## Documentation
 
