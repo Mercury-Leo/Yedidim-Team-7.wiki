@@ -11,19 +11,15 @@
 
 ## Iteration Goals  
 
-Our Main Goal:
 
-The MVP iteration is about a product with just basic features to satisfy early customers and provide feedback for future product development. The goal is to get a simple version of the solution out into the hands of the users to make sure that you’re on the right track and identify the highest-priority things to do next.
-In essence, the MVP is the “first draft” of a product, and it has to meet the threshold of a successful iteration.
-In our product, the MVP iteration includes the user first interface , player menu that includes navigation buttons between few pages, the main page of mission and, in addition the Admin control panel which is the command center in which Admins control the flow of the game.
+#####On the Admin app : 
 
+continue 
 
-Sub Goals:
+the goal on this iteration is to learn about Vu and is connection to firebase 
+and of course to start the Admin app 
 
-Learning the API of GOOGLE MAPS and knows how to work with.
-Learning and programming client sides that includes admin and users.
-Designing the XML.
-
+#####On the Player app : 
 
 
 ## Team Roles
@@ -34,7 +30,7 @@ Designing the XML.
 |[Omer](https://github.com/omerm80)|  | [Task]() |
  |[Ori](https://github.com/oribn)| | [Task]() |
  |[Osher](https://github.com/oshersi)| Start the ScoreActivity |  [Task]() |
-|[Schlomo](https://github.com/schlomo55)| Continue Xml + run test and approv the code (Android) +  |  [Task ]() |
+|[Schlomo](https://github.com/schlomo55)| Continue Xml + run test and approv the code (Android)  |  [Task ]() |
 
 ## Task Management
 The issues which every team member gets can be seen in the following link [issues](https://github.com/Mercury-Leo/Yedidim-Team-7/issues).  
@@ -43,15 +39,15 @@ The Kanban which gives tasks for every team member and the current progress can 
 
 | Assign To| Role  | Time for project/per week | Time to finish taks | Insurance time |Total /per week|
 |----|---|---|---|---|---|
-|[Mercury](https://github.com/mercury-leo)| [Continue the Admin app](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009261) | 6 hours| 20 hours| 1 hour | 3 weeks + 2 hours|
-|[Omer](https://github.com/omerm80)| [Finish the class Mission](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009475) | 6 hours| 13 hours| 1 hour | 2 weeks + 1 hour |
- |[Ori](https://github.com/oribn)| [Start the class PlayerMenu](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009321) | 6 hours| 14 hours | 1 hour | 2 weeks + 2 hours |
- |[Osher](https://github.com/oshersi), [Schlomo](https://github.com/schlomo55)| [Continue the class Main](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1#card-9009447) | 6 hours| 30 hours | 1 hour | 5 weeks + 1 hour |
-|[Schlomo](https://github.com/schlomo55)| [start the Xml (Android)](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/16) | 3 hours| 11 hours | 1 hour | 4 weeks |
+|[Mercury](https://github.com/mercury-leo)| [Start the Admin app]() | 6 hours| 12 hours| 1 hour | 2 weeks|
+|[Omer](https://github.com/omerm80)| []() | 6 hours| 11 hours| 1 hour | 2 weeks  |
+ |[Ori](https://github.com/oribn)| []() | 6 hours| 11 hours | 1 hour | 2 weeks  |
+ |[Osher](https://github.com/oshersi)| [Start the ScoreActivity]() | 6 hours| 11 hours | 1 hour | 2 weeks |
+|[Schlomo](https://github.com/schlomo55)| [Continue Xml + run test and approv the code (Android)]() | 6 hours| 11 hours | 1 hour | 2 weeks |
 
 #### Screen shots
 
-##### Admin application
+##### Player application
 
 ![add](https://i.imgur.com/asM6TRz.png)
 
@@ -67,7 +63,7 @@ Relevant can be seen at the [product](https://github.com/Mercury-Leo/Yedidim-Tea
  After a lot of thinking we decide that we will pass the Admin app to Vu (like Angular ) because of some problem to 
 connect and  pass data on firebase .
 
-#### Player side
+##### Player side
 
  We give our first version on the app and we receive some point to update and fix,  specially on the design .
 
