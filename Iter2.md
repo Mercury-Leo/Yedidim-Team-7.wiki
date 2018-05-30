@@ -49,7 +49,7 @@ The Kanban which gives tasks for every team member and the current progress can 
 
 ###### Player application photo :
 
-![FirstPage](https://imgur.com/NN92fU2.jpeg = 250x250)
+![FirstPage](https://imgur.com/NN92fU2.jpeg | width=48)
 
 ![Inscription](https://imgur.com/igWXU0W.png)
 
