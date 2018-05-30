@@ -1,4 +1,5 @@
-# Iteration 1 - Minimum viable product
+# Iteration 2
+
 ### Content
 * [Iteration Goals](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2---MVP#iteration-goals)
 * [Team Roles](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2---MVP#team-roles)
