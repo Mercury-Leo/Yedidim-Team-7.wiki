@@ -15,12 +15,11 @@
 
 ###### On the Admin app : 
 
-the goal on this iteration is to learn about Vue and is connection to firebase 
-and of course to start the Admin app 
+The goal of this iteration is to study Vue and how it connects with Firebase and implement it in the admin site.
 
 ###### On the Player app : 
 
-continue the XML and finish the ScoreActivity and make a beta version of the app .
+Continue the XML and finish the ScoreActivity and make a beta version of the app .
 
 ## Team Roles
 
