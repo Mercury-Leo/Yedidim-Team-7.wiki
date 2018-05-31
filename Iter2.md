@@ -75,7 +75,7 @@ JS framework similar to Angular which has lots of useful functions and works wel
 
 ## Process, Methods & Tools
 
- * Start to work on the Amin app on VUE 
+ * Start to work on the Admin app on VUE 
  * We have to start writing the XML (Player on Android) using Android Studio.
  * We have to continue writing \ (Player on Android) using Intellj IDEA.
 
@@ -87,11 +87,11 @@ In the next interation we will focus on :
  
  ###### On the player app (Android):
 
- * relase the beta version 
- * make test on the app and approve it 
-
+ * Release Beta version
+ * Write tests for Beta version
 
 
 ###### On the Admin app (VUE):
  
-* continue the App and start connection with firebase 
+* Finish HTML & CSS design 
+* Connect site to Firebase
