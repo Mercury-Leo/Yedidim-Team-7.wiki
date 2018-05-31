@@ -29,7 +29,7 @@ Continue the XML and finish the ScoreActivity and make a beta version of the app
 |[Omer](https://github.com/omerm80)|  | [Task]() |
  |[Ori](https://github.com/oribn)| | [Task]() |
  |[Osher](https://github.com/oshersi)| Start the ScoreActivity |  [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/18) |
-|[Schlomo](https://github.com/schlomo55)| Continue Xml + run test and approv the code (Android)  |  [Task ](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/19) |
+|[Schlomo](https://github.com/schlomo55)| Continue XML+ run test and approve the code (Android)  |  [Task ](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/19) |
 
 ## Task Management
 The issues which every team member gets can be seen in the following link [issues](https://github.com/Mercury-Leo/Yedidim-Team-7/issues).  
