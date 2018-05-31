@@ -63,10 +63,11 @@ Relevant can be seen at the [product](https://github.com/Mercury-Leo/Yedidim-Tea
 ## Meeting Summaries
 
 
-###### Adim side
+###### Admin site
 
- After a lot of thinking we decide that we will pass the Admin app to Vue (like Angular ) because of some problem to 
-connect and  pass data on firebase .
+After encountering a lot of fatal bugs while writing the Admin app with C# it was clear it would take more time to fix the bugs than start anew.
+Rethinking our approach on handling the Admins control we decided to switch to Vue which is a
+JS framework similar to Angular which has lots of useful functions and works well with Firebase.
 
 ###### Player side
 
