@@ -7,6 +7,7 @@
 * [Documentation](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2#documentation)
 * [Meeting Summaries](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2#meeting-summaries)
 * [Process, Methods & Tools](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2#process-methods--tools)
+* [Tests]()
 * [Next Iteration Planning](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter2#next-iteration-planning)
 
 
@@ -78,6 +79,9 @@ JS framework similar to Angular which has lots of useful functions and works wel
  * Start to work on the Admin app on VUE 
  * We have to start writing the XML (Player on Android) using Android Studio.
  * We have to continue writing \ (Player on Android) using Intellj IDEA.
+
+## Tests
+
 
 ## Next Iteration Planning
 
