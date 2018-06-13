@@ -82,6 +82,14 @@ JS framework similar to Angular which has lots of useful functions and works wel
 
 ## Tests
 
+###### On the Player app : 
+
+
+
+###### On the Mission app : 
+
+
+
 
 ## Next Iteration Planning
 
