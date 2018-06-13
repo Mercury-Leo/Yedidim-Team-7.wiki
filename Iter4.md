@@ -1,11 +1,11 @@
-# Iteration 3
+# Final  Iteration 
 
 ### Content
 * [Iteration Goals](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter4#iteration-goals)
 * [Team Roles](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter4#team-roles)
 * [Task Management](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter4#task-management)
 * [Documentation](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter4#documentation)
-* [Meeting Summaries](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter4#meeting-summaries)
+* [Meeting Summaries](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter4#last-meeting-summaries)
 * [Process, Methods & Tools](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter4#process-methods--tools)
 * [Tests](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter4#tests)
 
@@ -16,11 +16,12 @@
 
 ###### On the Admin app : 
 
-The goal of this iteration is to study Vue and how it connects with Firebase and implement it in the admin site.
+////////////////////////////////
 
 ###### On the Player app : 
 
-The goal of this iteration is to release a beta version for this app 
+//////////////////////////////////
+
 ## Team Roles
 
 | Assign To| Role  | Task | 
@@ -47,31 +48,29 @@ The Kanban which gives tasks for every team member and the current progress can 
 #### Screen shots
 
 ###### Player application photo :
+///////////////////////////////////
+/////////////////////////////////////
 
-![FirstPage](https://imgur.com/NN92fU2.png)
+###### Admin application photo :
 
-![Inscription](https://imgur.com/igWXU0W.png)
 
-![Map](https://imgur.com/lsGBefi.png)
+////////////////////////////////////////////////////////
 
-![Menu](https://imgur.com/mKqnqpe.png)
 
 ## Documentation
 
 Relevant can be seen at the [product](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Product) page.
 
-## Meeting Summaries
+## Last Meeting Summaries
 
 
 ###### Admin site
 
-After encountering a lot of fatal bugs while writing the Admin app with C# it was clear it would take more time to fix the bugs than start anew.
-Rethinking our approach on handling the Admins control we decided to switch to Vue which is a
-JS framework similar to Angular which has lots of useful functions and works well with Firebase.
+//////////////////////////////////////////////////////////////////////////
 
 ###### Player side
 
- We give our first version on the app and we receive some point to update and fix,  specially on the design .
+///////////////////////////////////////////////////////////////////////////////////
 
 ## Process, Methods & Tools
 
@@ -83,9 +82,8 @@ JS framework similar to Angular which has lots of useful functions and works wel
 
 ###### On the Player app : 
 
-In this iteration we tested Google Maps. We checked how to get the location from the map, we tested how much the location is precise(GPS), we checked how fast the application download the maps and update the location and we tested our connection to the firebase.
+/////////////////////////////////////////////////////////////////////
 
 ###### On the Admin app : 
 
-In this iteration we tested the software and we don't know how to use it well already and we learned about the software and how to use it.
-
+/////////////////////////////////////////////////////////////////////
