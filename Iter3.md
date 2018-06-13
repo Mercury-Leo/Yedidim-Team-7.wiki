@@ -16,11 +16,12 @@
 
 ###### On the Admin app : 
 
-The goal of this iteration is to study Vue and how it connects with Firebase and implement it in the admin site.
+/////////////////////////////////////////////////////////
 
 ###### On the Player app : 
 
-The goal of this iteration is to release a beta version for this app 
+//////////////////////////////////////////////////////////
+
 ## Team Roles
 
 | Assign To| Role  | Task | 
@@ -48,13 +49,11 @@ The Kanban which gives tasks for every team member and the current progress can 
 
 ###### Player application photo :
 
-![FirstPage](https://imgur.com/NN92fU2.png)
+////////////////////////////////////////////
 
-![Inscription](https://imgur.com/igWXU0W.png)
+###### Admin application photo :
 
-![Map](https://imgur.com/lsGBefi.png)
-
-![Menu](https://imgur.com/mKqnqpe.png)
+////////////////////////////////////////////////////////
 
 ## Documentation
 
@@ -65,13 +64,12 @@ Relevant can be seen at the [product](https://github.com/Mercury-Leo/Yedidim-Tea
 
 ###### Admin site
 
-After encountering a lot of fatal bugs while writing the Admin app with C# it was clear it would take more time to fix the bugs than start anew.
-Rethinking our approach on handling the Admins control we decided to switch to Vue which is a
-JS framework similar to Angular which has lots of useful functions and works well with Firebase.
+////////////////////////////////////////////
+///////////////////////////////////////////
 
 ###### Player side
 
- We give our first version on the app and we receive some point to update and fix,  specially on the design .
+//////////////////////////////////////////////
 
 ## Process, Methods & Tools
 
@@ -87,7 +85,8 @@ In this iteration we tested Google Maps. We checked how to get the location from
 
 ###### On the Admin app : 
 
-In this iteration we tested the software and we don't know how to use it well already and we learned about the software and how to use it.
+In this iteration we tested the software and we don't know how to use it well .
+So  we learned about the software and how to use it.
 
 
 ## Next Iteration Planning
@@ -98,11 +97,11 @@ In the next interation we will focus on :
  
  ###### On the player app (Android):
 
- * Release Beta version
- * Write tests for Beta version
+ * //////////////////////
+ * /////////////////////
 
 
 ###### On the Admin app (VUE):
  
-* Finish HTML & CSS design 
-* Connect site to Firebase
+* ///////////////////////// 
+* ////////////////////////
