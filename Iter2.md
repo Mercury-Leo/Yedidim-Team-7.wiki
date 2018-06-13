@@ -84,11 +84,11 @@ JS framework similar to Angular which has lots of useful functions and works wel
 
 ###### On the Player app : 
 
+In this iteration we tested Google Maps. We checked how to get the location from the map, we tested how much the location is precise(GPS), we checked how fast the application download the maps and update the location and we tested our connection to the firebase.
 
+###### On the Admin app : 
 
-###### On the Mission app : 
-
-
+In this iteration we tested the software and we don't know how to use it well already and we learned about the software and how to use it.
 
 
 ## Next Iteration Planning
