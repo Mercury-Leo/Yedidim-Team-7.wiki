@@ -28,11 +28,11 @@
 
 | Assign To| Role  | Task | 
 |----|---|---| 
-|[Mercury](https://github.com/mercury-leo)| Start the Admin app on Vue | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/20) |
-|[Omer](https://github.com/omerm80)|  | [Task]() |
- |[Ori](https://github.com/oribn)| | [Task]() |
- |[Osher](https://github.com/oshersi)| Add function to the waitActivity |  [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/18) |
-|[Schlomo](https://github.com/schlomo55)| Continue XML+ run test and approve the code (Android)  |  [Task ](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/19) |
+|[Mercury](https://github.com/mercury-leo)| Make the admin system from the begging in web design with angular | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/20) |
+|[Omer](https://github.com/omerm80)| Start to work on the HelpActivity | [Task]() |
+ |[Ori](https://github.com/oribn)|Start to work on the InstructionActivity | [Task]() |
+ |[Osher](https://github.com/oshersi)|Start the WaitActivity |  [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/18) |
+|[Schlomo](https://github.com/schlomo55)| finish the xml design + start MapActivity with google API  |  [Task ](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/19) |
 
 ## Task Management
 The issues which every team member gets can be seen in the following link [issues](https://github.com/Mercury-Leo/Yedidim-Team-7/issues).  
@@ -44,7 +44,7 @@ The Kanban which gives tasks for every team member and the current progress can 
 |[Mercury](https://github.com/mercury-leo)| [Start the Admin app](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/20) | 6 hours| 11 hours| 1 hour | 2 weeks|
 |[Omer](https://github.com/omerm80)| []() | 6 hours| 11 hours| 1 hour | 2 weeks  |
  |[Ori](https://github.com/oribn)| []() | 6 hours| 11 hours | 1 hour | 2 weeks  |
- |[Osher](https://github.com/oshersi)| [Start the ScoreActivity](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/18) | 6 hours| 11 hours | 1 hour | 2 weeks |
+ |[Osher](https://github.com/oshersi)| [Start the WaitActivity](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/18) | 6 hours| 11 hours | 1 hour | 2 weeks |
 |[Schlomo](https://github.com/schlomo55)| [Continue Xml + run test and approv the code (Android)](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/19) | 6 hours| 11 hours | 1 hour | 2 weeks |
 
 #### Screen shots
