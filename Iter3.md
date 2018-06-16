@@ -31,7 +31,7 @@
 |[Mercury](https://github.com/mercury-leo)| Start the Admin app on Vue | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/20) |
 |[Omer](https://github.com/omerm80)|  | [Task]() |
  |[Ori](https://github.com/oribn)| | [Task]() |
- |[Osher](https://github.com/oshersi)| Start the ScoreActivity |  [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/18) |
+ |[Osher](https://github.com/oshersi)| Add function to the waitActivity |  [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/18) |
 |[Schlomo](https://github.com/schlomo55)| Continue XML+ run test and approve the code (Android)  |  [Task ](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/19) |
 
 ## Task Management
@@ -66,13 +66,12 @@ Relevant can be seen at the [product](https://github.com/Mercury-Leo/Yedidim-Tea
 
 ###### Admin site
 
-////////////////////////////////////////////
-///////////////////////////////////////////
+We started to work on the admin app in VUE which is a js framework(similar to angular).
+We finished the html design but we need to fix couple of things on the css that will make the app according our costumer request.
 
 ###### Player side
 
-//////////////////////////////////////////////
-
+We finally made our Beta version and saw that we need to fix many bugs for the final version. 
 ## Process, Methods & Tools
 
  * Start to work on the Admin app on VUE 
