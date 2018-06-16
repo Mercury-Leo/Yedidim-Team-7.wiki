@@ -94,14 +94,4 @@ So  we learned about the software and how to use it.
 * Link to [Iter4](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter4) page
 
 In the next interation we will focus on : 
- 
- ###### On the player app (Android):
-
- * //////////////////////
- * /////////////////////
-
-
-###### On the Admin app (VUE):
- 
-* ///////////////////////// 
-* ////////////////////////
+ Playing the game with our costumer to check if it works well and to check if we need to fix things in the application and finish some final details.
