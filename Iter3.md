@@ -28,7 +28,7 @@
 
 | Assign To| Role  | Task | 
 |----|---|---| 
-|[Mercury](https://github.com/mercury-leo)| Make the admin system from the begging in web design with angular | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/20) |
+|[Mercury](https://github.com/mercury-leo)| Make firebase connection for the admin app | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/21) |
 |[Omer](https://github.com/omerm80)| Start to work on the HelpActivity | [Task]() |
  |[Ori](https://github.com/oribn)|Start to work on the InstructionActivity | [Task]() |
  |[Osher](https://github.com/oshersi)|Start the WaitActivity |  [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/18) |
@@ -41,7 +41,7 @@ The Kanban which gives tasks for every team member and the current progress can 
 
 | Assign To| Role  | Time for project/per week | Time to finish taks | Insurance time |Total /per week|
 |----|---|---|---|---|---|
-|[Mercury](https://github.com/mercury-leo)| [Start the Admin app](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/20) | 6 hours| 11 hours| 1 hour | 2 weeks|
+|[Mercury](https://github.com/mercury-leo)| [Make firebase connection for the admin app](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/21) | 6 hours| 11 hours| 1 hour | 2 weeks|
 |[Omer](https://github.com/omerm80)| []() | 6 hours| 11 hours| 1 hour | 2 weeks  |
  |[Ori](https://github.com/oribn)| []() | 6 hours| 11 hours | 1 hour | 2 weeks  |
  |[Osher](https://github.com/oshersi)| [Start the WaitActivity](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/18) | 6 hours| 11 hours | 1 hour | 2 weeks |
