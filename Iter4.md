@@ -43,7 +43,7 @@ The Kanban which gives tasks for every team member and the current progress can 
 |[Mercury](https://github.com/mercury-leo)| [ finish the admin app](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/20) | 6 hours| 11 hours| 1 hour | 2 weeks|
 |[Omer](https://github.com/omerm80)| [finish the HelpActivity+ PopActivity]() | 6 hours| 11 hours| 1 hour | 2 weeks  |
  |[Ori](https://github.com/oribn)| [finish the InstructionActivity+InscriptionActivity]() | 6 hours| 11 hours | 1 hour | 2 weeks  |
- |[Osher](https://github.com/oshersi)| [Start the ScoreActivity](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/18) | 6 hours| 11 hours | 1 hour | 2 weeks |
+ |[Osher](https://github.com/oshersi)| [add function to the WaitActivity(make the runtime efficiently)](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/18) | 6 hours| 11 hours | 1 hour | 2 weeks |
 |[Schlomo](https://github.com/schlomo55)| [finish the MapActivity+QuestionActivity](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/19) | 6 hours| 11 hours | 1 hour | 2 weeks |
 
 #### Screen shots
