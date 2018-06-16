@@ -48,15 +48,14 @@ The Kanban which gives tasks for every team member and the current progress can 
 |[Schlomo](https://github.com/schlomo55)| [Continue Xml + run test and approv the code (Android)](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/19) | 6 hours| 11 hours | 1 hour | 2 weeks |
 
 #### Screen shots
-![Admin app](https://i.imgur.com/Sj05I6C.png)
+
 ###### Player application photo :
 
 ////////////////////////////////////////////
 
 ###### Admin application photo :
 
-////////////////////////////////////////////////////////
-
+![Admin app](https://i.imgur.com/Sj05I6C.png)
 ## Documentation
 
 Relevant can be seen at the [product](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Product) page.
