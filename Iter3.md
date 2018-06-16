@@ -16,11 +16,13 @@
 
 ###### On the Admin app : 
 
-/////////////////////////////////////////////////////////
+* Finish HTML & CSS design
+* Connect site to Firebase
 
 ###### On the Player app : 
 
-//////////////////////////////////////////////////////////
+* Release Beta version
+* Write tests for Beta version
 
 ## Team Roles
 
