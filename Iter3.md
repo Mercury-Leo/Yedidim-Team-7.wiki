@@ -30,7 +30,7 @@
 |----|---|---| 
 |[Mercury](https://github.com/mercury-leo)| Make firebase connection for the admin app | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/21) |
 |[Omer](https://github.com/omerm80)| Start to work on the HelpActivity | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/22) |
- |[Ori](https://github.com/oribn)|Start to work on the InstructionActivity | [https://github.com/Mercury-Leo/Yedidim-Team-7/issues/23]() |
+ |[Ori](https://github.com/oribn)|Start to work on the InstructionActivity | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/23) |
  |[Osher](https://github.com/oshersi)|Start the WaitActivity |  [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/24) |
 |[Schlomo](https://github.com/schlomo55)| finish the xml design + start MapActivity with google API  |  [Task ](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/19) |
 
