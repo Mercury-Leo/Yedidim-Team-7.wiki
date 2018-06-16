@@ -27,8 +27,8 @@ Continue the XML and finish the ScoreActivity and make a beta version of the app
 | Assign To| Role  | Task | 
 |----|---|---| 
 |[Mercury](https://github.com/mercury-leo)| Start the Admin app on Vue | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/20) |
-|[Omer](https://github.com/omerm80)|  | [Task]() |
- |[Ori](https://github.com/oribn)| | [Task]() |
+|[Omer](https://github.com/omerm80)| Work on the player menu | [Task]() |
+ |[Ori](https://github.com/oribn)|Work on the player menu | [Task]() |
  |[Osher](https://github.com/oshersi)| Start the ScoreActivity |  [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/18) |
 |[Schlomo](https://github.com/schlomo55)| Continue XML+ run test and approve the code (Android)  |  [Task ](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/19) |
 
