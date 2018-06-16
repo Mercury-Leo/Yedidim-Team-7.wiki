@@ -12,39 +12,9 @@
 
 
 ## Iteration Goals  
+In this iteration we will play the game to make sure that the games works well and if we will have a problem we will fix it. (There is no better test than play it ourself).
 
 
-###### On the Admin app : 
-
-finish the final version of the admin app.
-
-
-###### On the Player app : 
-
-finish the final version of the player and make it efficient in terms of running time.
-
-## Team Roles
-
-| Assign To| Role  | Task | 
-|----|---|---| 
-|[Mercury](https://github.com/mercury-leo)| finish the admin app | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/20) |
-|[Omer](https://github.com/omerm80)| finish the HelpActivity+ PopActivity | [Task]() |
- |[Ori](https://github.com/oribn)|finish the InstructionActivity+InscriptionActivity | [Task]() |
- |[Osher](https://github.com/oshersi)| add function to the WaitActivity(make the runtime efficiently) |  [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/18) |
-|[Schlomo](https://github.com/schlomo55)| finish the MapActivity+QuestionActivity  |  [Task ](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/19) |
-
-## Task Management
-The issues which every team member gets can be seen in the following link [issues](https://github.com/Mercury-Leo/Yedidim-Team-7/issues).  
-The Kanban which gives tasks for every team member and the current progress can be seen in the following link [boards](https://github.com/Mercury-Leo/Yedidim-Team-7/projects/1).
-#### Total Estimation
-
-| Assign To| Role  | Time for project/per week | Time to finish taks | Insurance time |Total /per week|
-|----|---|---|---|---|---|
-|[Mercury](https://github.com/mercury-leo)| [ finish the admin app](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/20) | 6 hours| 11 hours| 1 hour | 2 weeks|
-|[Omer](https://github.com/omerm80)| [finish the HelpActivity+ PopActivity]() | 6 hours| 11 hours| 1 hour | 2 weeks  |
- |[Ori](https://github.com/oribn)| [finish the InstructionActivity+InscriptionActivity]() | 6 hours| 11 hours | 1 hour | 2 weeks  |
- |[Osher](https://github.com/oshersi)| [add function to the WaitActivity(make the runtime efficiently)](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/18) | 6 hours| 11 hours | 1 hour | 2 weeks |
-|[Schlomo](https://github.com/schlomo55)| [finish the MapActivity+QuestionActivity](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/19) | 6 hours| 11 hours | 1 hour | 2 weeks |
 
 #### Screen shots
 
@@ -64,27 +34,8 @@ Relevant can be seen at the [product](https://github.com/Mercury-Leo/Yedidim-Tea
 
 ## Last Meeting Summaries
 
+In the last meeting we closed all the details on the application and we gave our final version of the application. 
 
-###### Admin site
-
-//////////////////////////////////////////////////////////////////////////
-
-###### Player side
-
-///////////////////////////////////////////////////////////////////////////////////
-
-## Process, Methods & Tools
-
- * Start to work on the Admin app on VUE 
- * We have to start writing the XML (Player on Android) using Android Studio.
- * We have to continue writing \ (Player on Android) using Intellj IDEA.
 
 ## Tests
-
-###### On the Player app : 
-
-Make a comprehensive testing that will check real time navigation.
-
-###### On the Admin app : 
-
-Make a test that will check the data updating on the firebase and make a test that will check that the data that the admin input to the server are matching to the date from the player call.
+The team played the game with our client to check if it works well and we have divided to team groups.
