@@ -29,9 +29,9 @@
 | Assign To| Role  | Task | 
 |----|---|---| 
 |[Mercury](https://github.com/mercury-leo)| Make firebase connection for the admin app | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/21) |
-|[Omer](https://github.com/omerm80)| Start to work on the HelpActivity | [Task]() |
+|[Omer](https://github.com/omerm80)| Start to work on the HelpActivity | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/22) |
  |[Ori](https://github.com/oribn)|Start to work on the InstructionActivity | [Task]() |
- |[Osher](https://github.com/oshersi)|Start the WaitActivity |  [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/18) |
+ |[Osher](https://github.com/oshersi)|Start the WaitActivity |  [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/24) |
 |[Schlomo](https://github.com/schlomo55)| finish the xml design + start MapActivity with google API  |  [Task ](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/19) |
 
 ## Task Management
@@ -42,9 +42,9 @@ The Kanban which gives tasks for every team member and the current progress can 
 | Assign To| Role  | Time for project/per week | Time to finish taks | Insurance time |Total /per week|
 |----|---|---|---|---|---|
 |[Mercury](https://github.com/mercury-leo)| [Make firebase connection for the admin app](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/21) | 6 hours| 11 hours| 1 hour | 2 weeks|
-|[Omer](https://github.com/omerm80)| []() | 6 hours| 11 hours| 1 hour | 2 weeks  |
+|[Omer](https://github.com/omerm80)| [https://github.com/Mercury-Leo/Yedidim-Team-7/issues/22]() | 6 hours| 11 hours| 1 hour | 2 weeks  |
  |[Ori](https://github.com/oribn)| []() | 6 hours| 11 hours | 1 hour | 2 weeks  |
- |[Osher](https://github.com/oshersi)| [Start the WaitActivity](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/18) | 6 hours| 11 hours | 1 hour | 2 weeks |
+ |[Osher](https://github.com/oshersi)| [Start the WaitActivity](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/24) | 6 hours| 11 hours | 1 hour | 2 weeks |
 |[Schlomo](https://github.com/schlomo55)| [Continue Xml + run test and approv the code (Android)](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/19) | 6 hours| 11 hours | 1 hour | 2 weeks |
 
 #### Screen shots
