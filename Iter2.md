@@ -40,8 +40,8 @@ The Kanban which gives tasks for every team member and the current progress can 
 | Assign To| Role  | Time for project/per week | Time to finish taks | Insurance time |Total /per week|
 |----|---|---|---|---|---|
 |[Mercury](https://github.com/mercury-leo)| [Start the Admin app](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/20) | 6 hours| 11 hours| 1 hour | 2 weeks|
-|[Omer](https://github.com/omerm80)| []() | 6 hours| 11 hours| 1 hour | 2 weeks  |
- |[Ori](https://github.com/oribn)| []() | 6 hours| 11 hours | 1 hour | 2 weeks  |
+|[Omer](https://github.com/omerm80)| Work on the player menu| 6 hours| 11 hours| 1 hour | 2 weeks  |
+ |[Ori](https://github.com/oribn)| Work on the player menu| 6 hours| 11 hours | 1 hour | 2 weeks  |
  |[Osher](https://github.com/oshersi)| [Start the ScoreActivity](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/18) | 6 hours| 11 hours | 1 hour | 2 weeks |
 |[Schlomo](https://github.com/schlomo55)| [Continue Xml + run test and approv the code (Android)](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/19) | 6 hours| 11 hours | 1 hour | 2 weeks |
 
