@@ -29,10 +29,10 @@
 | Assign To| Role  | Task | 
 |----|---|---| 
 |[Mercury](https://github.com/mercury-leo)| Make firebase connection for the admin app | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/21) |
-|[Omer](https://github.com/omerm80)| Start to work on the HelpActivity | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/22) |
- |[Ori](https://github.com/oribn)|Start to work on the InstructionActivity | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/23) |
- |[Osher](https://github.com/oshersi)|Start the WaitActivity |  [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/24) |
-|[Schlomo](https://github.com/schlomo55)| finish the xml design + start MapActivity with google API  |  [Task ](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/19) |
+|[Omer](https://github.com/omerm80)|  work on the HelpActivity | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/22) |
+ |[Ori](https://github.com/oribn)| work on the InstructionActivity | [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/23) |
+ |[Osher](https://github.com/oshersi)| WaitActivity |  [Task](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/24) |
+|[Schlomo](https://github.com/schlomo55)| finish the mapsActivity  |  [Task ](https://github.com/Mercury-Leo/Yedidim-Team-7/issues/19) |
 
 ## Task Management
 The issues which every team member gets can be seen in the following link [issues](https://github.com/Mercury-Leo/Yedidim-Team-7/issues).  
@@ -51,11 +51,18 @@ The Kanban which gives tasks for every team member and the current progress can 
 
 ###### Player application photo :
 
-////////////////////////////////////////////
+[Imgur](https://i.imgur.com/eoCQjT1.jpg)
+
+[Imgur](https://i.imgur.com/vGqmw63.png)
+
+[Imgur](https://i.imgur.com/5ETlkqt.png)
+
 
 ###### Admin application photo :
 
 ![Admin app](https://i.imgur.com/Sj05I6C.png)
+
+
 ## Documentation
 
 Relevant can be seen at the [product](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Product) page.
