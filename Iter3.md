@@ -85,8 +85,10 @@ In this iteration we tested Google Maps. We checked how to get the location from
 
 ###### On the Admin app : 
 
-In this iteration we tested the software and we don't know how to use it well .
-So  we learned about the software and how to use it.
+The tests were composed of a number of subjects.
+HTML in different devices.
+Function logic.
+We tested the admin web site on 10 different computers with different screen sizes to check how it holds out. We also tested how well it works with mobile devices.
 
 
 ## Next Iteration Planning
