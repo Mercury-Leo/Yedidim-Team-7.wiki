@@ -2,8 +2,6 @@
 
 ### Content
 * [Iteration Goals](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter4#iteration-goals)
-* [Team Roles](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter4#team-roles)
-* [Task Management](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter4#task-management)
 * [Documentation](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter4#documentation)
 * [Meeting Summaries](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter4#last-meeting-summaries)
 * [Process, Methods & Tools](https://github.com/Mercury-Leo/Yedidim-Team-7/wiki/Iter4#process-methods--tools)
