@@ -10,7 +10,7 @@
 
 
 ## Iteration Goals  
-In this iteration we will play the game to make sure that the games works well and if we will have a problem we will fix it. (There is no better test than play it ourself).Before that we going to the last meeting with the costumer we will delete all the print in the app that was made for testing and make the code clean, and add some documentation on the functions.
+In this iteration our main focus will be on functional testing. we will play the game to make sure that the games works well and if we will have a problem we will fix it. (There is no better test than play it ourself).Before that we going to the last meeting with the costumer we will delete all the print in the app that was made for testing and make the code clean, and add some documentation on the functions.
 
 
 Now that we have finish to build the application Admin and Player we (the team and our freinds  ) will play the game to see 
