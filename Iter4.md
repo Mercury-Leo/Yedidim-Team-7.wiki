@@ -35,10 +35,11 @@ Relevant can be seen at the [product](https://github.com/Mercury-Leo/Yedidim-Tea
 
 ## Last Meeting Summaries
 
+Before the last meeting with the representative Schlomo went to Yedidim and talked with the higher ups and CEO and showed them the progress we made and they were satisfied. 
 
-Before the last meeting schlomo went to one of the ceremony of the organisation of Yedidim and he make a game for the CEO and he staf to show the work we have done and they was very happy of the product .
+Last Sunday on the 17 to June we held our last meeting and went over what has been done and tested and what else is needed to be worked before the last product.
 
-And In the last meeting we closed all the details on the application(change some picture) and we gave our final version of the application. 
+
 
 
 ## Tests
