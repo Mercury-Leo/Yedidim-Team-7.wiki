@@ -10,7 +10,8 @@
 
 
 ## Iteration Goals  
-In this iteration our main focus will be on functional testing. we will play the game to make sure that the games works well and if we will have a problem we will fix it. (There is no better test than play it ourself).Before that we going to the last meeting with the costumer we will delete all the print in the app that was made for testing and make the code clean, and add some documentation on the functions.
+In this iteration our main focus will be on functional testing. The application and the web site as are now finished and are in need of full tests. On the admin side we will start a myriad of games in all kinds of situations in order to test the functionality, we will also stress test the app by using lots of phones on to play the game. On the admin side we will run a lot of games with parameters on the end line, testing to see what if any parameters could cause problems. Testing that the functions work and that parameters that arent allowed cannot be used.
+Once tests are finished we will go over the code and make sure its clean of any unusable functions and of useless prints/  
 
 
 Now that we have finish to build the application Admin and Player we (the team and our freinds  ) will play the game to see 
