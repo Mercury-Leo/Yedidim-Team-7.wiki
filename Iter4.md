@@ -38,9 +38,8 @@ Relevant can be seen at the [product](https://github.com/Mercury-Leo/Yedidim-Tea
 Before the last meeting with the representative Schlomo went to Yedidim and talked with the higher ups and CEO and showed them the progress we made and they were satisfied. 
 
 Last Sunday on the 17 to June we held our last meeting and went over what has been done and tested and what else is needed to be worked before the last product.
-
-
-
+The results of the meeting were mostly to make sure the app and the admin site were integrated as intended.
+The admin site had some minor fixed needed to be done in order to work well with the app.
 
 ## Tests
 
