@@ -38,6 +38,8 @@ In game look of the teams
 How to end the game
 ![end](https://i.imgur.com/i3eSBxr.jpg)
 
+Firebase look of the teams
+![Imgur](https://i.imgur.com/QOZqohy.jpg)
 
 ## Documentation
 
