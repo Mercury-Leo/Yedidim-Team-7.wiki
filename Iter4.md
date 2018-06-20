@@ -20,8 +20,20 @@ Once we are finished we will send the application to the client and get feedback
 #### Screen shots
 
 ###### Player application photo :
-///////////////////////////////////
-/////////////////////////////////////
+
+Missions page
+![Imgur](https://i.imgur.com/8hv7aTX.jpg)
+
+About the mission location
+![Imgur](https://i.imgur.com/6HRCLKX.jpg)
+
+Types of missions:
+
+![Imgur](https://i.imgur.com/0Hdcfk5.jpg)
+
+![Imgur](https://i.imgur.com/vc4lcc4.jpg)
+
+![Imgur](https://i.imgur.com/671bhtY.jpg)
 
 ###### Admin application photo :
 
