@@ -43,4 +43,12 @@ The admin site had some minor fixed needed to be done in order to work well with
 
 ## Tests
 
-The team played the game and Schlomo with our client to check if it works well .
+### Application
+1. Check that the app accepts only valid parameters.
+2. Check that the app gets the right location when moving from GPS to Wifi.
+3. Play a game and test that the mission indeed opens when the player is near the location.
+
+### Admin site
+1. Checks that only valid parameters are accepted.
+2. Test that cannot enter pages that are locked while some flags are up.
+3. Start a game by making teams and checking the app gets the correct data and a game is working.
