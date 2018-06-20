@@ -26,7 +26,17 @@ Once we are finished we will send the application to the client and get feedback
 ###### Admin application photo :
 
 
-////////////////////////////////////////////////////////
+Building teams page
+[teams](https://i.imgur.com/lGgxGRZ.jpg)
+
+The created teams
+[created_teams](https://i.imgur.com/Vm4uu6s.jpg)
+
+In game look of the teams
+[Playing teams](https://i.imgur.com/9WOO0vL.jpg)
+
+How to end the game
+[end](https://i.imgur.com/i3eSBxr.jpg)
 
 
 ## Documentation
